@@ -14,7 +14,7 @@ This design gives the searching to the system and keeps the risky decision with 
 
 ## See it work
 
-Needs Python 3.10 or newer. It runs on a **simulated cluster**, so you don't need a cloud account or an API key.
+Needs Python 3.10 or newer. It runs on a **simulated cluster**, so you don't need a cloud account or an API key. The log and document parts work with your own files.
 
 ```bash
 git clone https://github.com/thesalmanahmd/agentic-incident-response.git
@@ -45,11 +45,66 @@ approve    incident approve ad695c69
 
 Then try `incident respond staging/billing`. The runbook fix doesn't help there, so the agent undoes it and calls an engineer.
 
+## Knowledge Studio
+
+![Knowledge Studio](assets/studio.png)
+
+Metrics show that something broke. Logs show why, and the fix is often in a document nobody has opened for months. The studio connects the three, on your own machine:
+
+1. **Import** several PDF, Markdown or text files at once. They become searchable passages in a [Qdrant](https://qdrant.tech) vector database.
+2. **Analyse** a log file. The system finds problems that are new or keep repeating, and raises an alert.
+3. **Read** the report. A small local language model explains the alert using your documents, with the file and page for each sentence.
+4. **Respond.** The agent repairs staging, or prepares the production case for an engineer.
+
+With Docker, everything starts together:
+
+```bash
+docker compose up --build
+```
+
+The first start downloads a model of about 1 GB. Then open http://127.0.0.1:8321.
+
+Without Docker, use any OpenAI-compatible model server, such as [Ollama](https://ollama.com). Without a model server you still get the alert, the evidence and the matching pages.
+
+```bash
+pip install -e ".[studio]"
+ollama pull qwen2.5:1.5b
+incident studio
+```
+
+To read a log without the studio, run `incident logs app.log`. It reads syslog, `journalctl -o short-iso`, `kubectl logs --timestamps --prefix`, log4j and lines that start with an ISO time.
+
+### What the language model may do
+
+| Rule | Why |
+|---|---|
+| It explains, and has no tools | Text inside a log or document can't make it act |
+| It isn't asked when no document matches | It can't guess an answer you didn't provide |
+| The system adds the references, not the model | A small model often cites the wrong page |
+| A sentence stays only if one source has most of its words and all of its numbers | Invented figures and advice are removed |
+| It sees log patterns, without the values | Addresses, user names and most IDs stay out of the prompt |
+
+These checks compare words and numbers. They can't prove that a sentence is right, so the report always shows the original passage.
+
+### Log patterns on real systems
+
+Measured against expert labels in the public [Loghub](https://github.com/logpai/loghub) collection, 2,000 lines per system. A line counts only when its whole group matches exactly.
+
+| Logs | Average | Range |
+|---|---|---|
+| Eight systems never seen while designing the rules | **72%** | 2% to 100% |
+| Six systems used while designing them | 81% | 36% to 100% |
+
+Six of the eight unseen systems score between 81% and 100%. Thunderbird (23%) and Proxifier (2%) need their own rules. Run `python scripts/measure_log_patterns.py` to repeat it.
+
+In the public OpenSSH sample, `incident logs` raises a critical alert for a real password attack: 85 "possible break-in" warnings and more than 500 failed passwords.
+
 ## How each stage works
 
 | Stage | What happens |
 |---|---|
 | Detect | Compares each metric with its own recent normal, so one spike is ignored |
+| Read logs | Turns lines into patterns and shows what is new or repeating |
 | Correlate | Groups alerts that are close in time and linked by a dependency |
 | Diagnose | Ranks the likely causes and gives a reason for each score |
 | Decide | Checks the environment and the actions allowed on that service |
@@ -115,12 +170,15 @@ Each one runs on its own. Together they show how I design the path from a commit
 ## Limits
 
 - The cluster and metrics are simulated. A real version needs a Kubernetes client, real metrics, identities for approvers and protected audit storage.
-- The agent follows rules and runbooks. There is no language model inside; you connect one through MCP.
+- The agent acts on rules and runbooks. The language model only explains, and never decides or acts.
+- The studio has no login, so it only listens on your own machine. Add sign-in and TLS before sharing it.
+- Passages must be similar enough to be used. That limit was set on a few sample documents, so check it with your own.
+- Scanned PDFs need OCR first. The embedding model works best with English.
 - It needs a correct map of which service depends on which.
 
 ## Test
 
 ```bash
-pip install -e ".[mcp,dev]"
+pip install -e ".[mcp,studio,dev]"
 pytest
 ```

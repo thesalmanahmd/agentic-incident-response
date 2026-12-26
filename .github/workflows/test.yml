@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: ${{ matrix.python }}
-      - run: pip install -e ".[mcp,dev]"
+      - run: pip install -e ".[mcp,studio,dev]"
       - run: ruff check . && ruff format --check .
       - run: pytest -q
       - run: incident evaluate --runs 1000
@@ -31,6 +31,26 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
-      - run: pip install ".[mcp]" bandit pip-audit
+      - run: pip install ".[mcp,studio]" bandit pip-audit
       - run: bandit -q -r incident_response --severity-level medium
       - run: pip-audit --skip-editable
+
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: docker compose up --build --detach
+      - name: Import documents, analyse the sample log and check the report
+        run: |
+          api() { curl -sS --fail-with-body --max-time 400 -H "X-Studio: 1" "$@"; }
+          for i in $(seq 60); do api http://127.0.0.1:8321/api/files && break || sleep 3; done
+          api -X POST http://127.0.0.1:8321/api/samples | tee files.json
+          jq -e '.added | length == 4' files.json
+          api -X POST http://127.0.0.1:8321/api/logs/sample | tee report.json
+          jq -e '.alert.service == "postgres" and .alert.severity == "critical"' report.json
+          jq -e '.guidance[0].file == "postgres-memory-guide.pdf"' report.json
+          jq -e '.note | contains("not available") | not' report.json
+          jq -r '.markdown' report.json
+      - if: failure()
+        run: docker compose logs --tail 80

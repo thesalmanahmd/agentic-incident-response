@@ -1,0 +1,1477 @@
+2026-01-10T02:30:00Z orders INFO order 439563 saved in 13 ms
+2026-01-10T02:30:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:30:03Z orders INFO order 150631 saved in 8 ms
+2026-01-10T02:30:04Z api INFO request 198702 finished in 33 ms
+2026-01-10T02:30:06Z orders INFO order 711097 saved in 7 ms
+2026-01-10T02:30:07Z api INFO request 325127 finished in 12 ms
+2026-01-10T02:30:09Z orders INFO order 190122 saved in 31 ms
+2026-01-10T02:30:12Z orders INFO order 352353 saved in 9 ms
+2026-01-10T02:30:15Z orders INFO order 161981 saved in 11 ms
+2026-01-10T02:30:16Z api INFO request 761259 finished in 50 ms
+2026-01-10T02:30:18Z orders INFO order 711316 saved in 7 ms
+2026-01-10T02:30:21Z orders INFO order 515949 saved in 7 ms
+2026-01-10T02:30:22Z api INFO request 148845 finished in 45 ms
+2026-01-10T02:30:24Z orders INFO order 239643 saved in 22 ms
+2026-01-10T02:30:27Z orders INFO order 666950 saved in 11 ms
+2026-01-10T02:30:27Z postgres LOG: checkpoint complete: wrote 316 buffers (3.2%)
+2026-01-10T02:30:30Z orders INFO order 208061 saved in 16 ms
+2026-01-10T02:30:33Z orders INFO order 674351 saved in 8 ms
+2026-01-10T02:30:36Z orders INFO order 749078 saved in 17 ms
+2026-01-10T02:30:39Z orders INFO order 657549 saved in 31 ms
+2026-01-10T02:30:40Z api INFO request 588218 finished in 47 ms
+2026-01-10T02:30:42Z orders INFO order 575198 saved in 27 ms
+2026-01-10T02:30:43Z web INFO GET /checkout/932967 200 43 ms
+2026-01-10T02:30:45Z orders INFO order 832948 saved in 19 ms
+2026-01-10T02:30:46Z web INFO GET /checkout/414834 200 87 ms
+2026-01-10T02:30:48Z orders INFO order 619167 saved in 25 ms
+2026-01-10T02:30:49Z api INFO request 401924 finished in 48 ms
+2026-01-10T02:30:51Z orders INFO order 176756 saved in 11 ms
+2026-01-10T02:30:54Z orders INFO order 272975 saved in 25 ms
+2026-01-10T02:30:55Z web INFO GET /checkout/612714 200 73 ms
+2026-01-10T02:30:57Z orders INFO order 141111 saved in 8 ms
+2026-01-10T02:30:58Z api INFO request 700861 finished in 60 ms
+2026-01-10T02:31:00Z orders INFO order 958105 saved in 24 ms
+2026-01-10T02:31:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:31:01Z web INFO GET /checkout/467188 200 83 ms
+2026-01-10T02:31:03Z orders INFO order 708064 saved in 33 ms
+2026-01-10T02:31:04Z web INFO GET /checkout/198142 200 54 ms
+2026-01-10T02:31:06Z orders INFO order 597128 saved in 8 ms
+2026-01-10T02:31:07Z web INFO GET /checkout/835567 200 59 ms
+2026-01-10T02:31:09Z orders INFO order 778563 saved in 32 ms
+2026-01-10T02:31:10Z web INFO GET /checkout/504531 200 64 ms
+2026-01-10T02:31:12Z orders INFO order 123658 saved in 33 ms
+2026-01-10T02:31:15Z orders INFO order 740595 saved in 11 ms
+2026-01-10T02:31:18Z orders INFO order 328807 saved in 22 ms
+2026-01-10T02:31:19Z web INFO GET /checkout/359642 200 70 ms
+2026-01-10T02:31:21Z orders INFO order 509940 saved in 35 ms
+2026-01-10T02:31:22Z web INFO GET /checkout/571007 200 71 ms
+2026-01-10T02:31:24Z orders INFO order 676129 saved in 21 ms
+2026-01-10T02:31:25Z api INFO request 959077 finished in 37 ms
+2026-01-10T02:31:27Z orders INFO order 676947 saved in 21 ms
+2026-01-10T02:31:27Z postgres LOG: checkpoint complete: wrote 224 buffers (1.2%)
+2026-01-10T02:31:28Z api INFO request 476198 finished in 53 ms
+2026-01-10T02:31:30Z orders INFO order 187015 saved in 15 ms
+2026-01-10T02:31:31Z web INFO GET /checkout/790504 200 49 ms
+2026-01-10T02:31:33Z orders INFO order 112649 saved in 35 ms
+2026-01-10T02:31:34Z api INFO request 291200 finished in 26 ms
+2026-01-10T02:31:36Z orders INFO order 395625 saved in 4 ms
+2026-01-10T02:31:37Z web INFO GET /checkout/660559 200 67 ms
+2026-01-10T02:31:39Z orders INFO order 739434 saved in 24 ms
+2026-01-10T02:31:40Z api INFO request 824035 finished in 64 ms
+2026-01-10T02:31:42Z orders INFO order 640531 saved in 7 ms
+2026-01-10T02:31:45Z orders INFO order 917857 saved in 29 ms
+2026-01-10T02:31:48Z orders INFO order 513264 saved in 10 ms
+2026-01-10T02:31:51Z orders INFO order 519894 saved in 7 ms
+2026-01-10T02:31:52Z web INFO GET /checkout/318904 200 76 ms
+2026-01-10T02:31:54Z orders INFO order 270187 saved in 11 ms
+2026-01-10T02:31:55Z web INFO GET /checkout/155129 200 33 ms
+2026-01-10T02:31:57Z orders INFO order 100244 saved in 13 ms
+2026-01-10T02:32:00Z orders INFO order 481272 saved in 5 ms
+2026-01-10T02:32:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:32:01Z web INFO GET /checkout/318054 200 68 ms
+2026-01-10T02:32:03Z orders INFO order 255766 saved in 20 ms
+2026-01-10T02:32:04Z api INFO request 731535 finished in 33 ms
+2026-01-10T02:32:06Z orders INFO order 597183 saved in 11 ms
+2026-01-10T02:32:07Z web INFO GET /checkout/611776 200 79 ms
+2026-01-10T02:32:09Z orders INFO order 603730 saved in 34 ms
+2026-01-10T02:32:10Z web INFO GET /checkout/251118 200 33 ms
+2026-01-10T02:32:12Z orders INFO order 886090 saved in 25 ms
+2026-01-10T02:32:13Z api INFO request 601871 finished in 63 ms
+2026-01-10T02:32:15Z orders INFO order 825674 saved in 14 ms
+2026-01-10T02:32:18Z orders INFO order 315183 saved in 37 ms
+2026-01-10T02:32:21Z orders INFO order 823588 saved in 38 ms
+2026-01-10T02:32:22Z api INFO request 894970 finished in 43 ms
+2026-01-10T02:32:24Z orders INFO order 412569 saved in 9 ms
+2026-01-10T02:32:27Z orders INFO order 373799 saved in 37 ms
+2026-01-10T02:32:27Z postgres LOG: checkpoint complete: wrote 115 buffers (2.3%)
+2026-01-10T02:32:30Z orders INFO order 658463 saved in 38 ms
+2026-01-10T02:32:30Z billing WARN retry 1 for invoice 333876
+2026-01-10T02:32:31Z api INFO request 445678 finished in 50 ms
+2026-01-10T02:32:33Z orders INFO order 743016 saved in 16 ms
+2026-01-10T02:32:34Z api INFO request 958084 finished in 35 ms
+2026-01-10T02:32:36Z orders INFO order 875813 saved in 18 ms
+2026-01-10T02:32:37Z web INFO GET /checkout/616719 200 65 ms
+2026-01-10T02:32:39Z orders INFO order 866513 saved in 5 ms
+2026-01-10T02:32:40Z api INFO request 928494 finished in 27 ms
+2026-01-10T02:32:42Z orders INFO order 595179 saved in 20 ms
+2026-01-10T02:32:43Z web INFO GET /checkout/734534 200 64 ms
+2026-01-10T02:32:45Z orders INFO order 568952 saved in 26 ms
+2026-01-10T02:32:46Z api INFO request 482348 finished in 15 ms
+2026-01-10T02:32:48Z orders INFO order 331171 saved in 10 ms
+2026-01-10T02:32:49Z web INFO GET /checkout/306261 200 63 ms
+2026-01-10T02:32:51Z orders INFO order 314301 saved in 34 ms
+2026-01-10T02:32:54Z orders INFO order 739906 saved in 4 ms
+2026-01-10T02:32:57Z orders INFO order 784697 saved in 26 ms
+2026-01-10T02:32:58Z api INFO request 188896 finished in 63 ms
+2026-01-10T02:33:00Z orders INFO order 792674 saved in 11 ms
+2026-01-10T02:33:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:33:01Z api INFO request 920304 finished in 55 ms
+2026-01-10T02:33:03Z orders INFO order 886579 saved in 16 ms
+2026-01-10T02:33:06Z orders INFO order 287193 saved in 31 ms
+2026-01-10T02:33:07Z api INFO request 448669 finished in 15 ms
+2026-01-10T02:33:09Z orders INFO order 939724 saved in 29 ms
+2026-01-10T02:33:12Z orders INFO order 879461 saved in 9 ms
+2026-01-10T02:33:13Z api INFO request 278261 finished in 18 ms
+2026-01-10T02:33:15Z orders INFO order 128887 saved in 13 ms
+2026-01-10T02:33:18Z orders INFO order 587958 saved in 13 ms
+2026-01-10T02:33:21Z orders INFO order 724815 saved in 34 ms
+2026-01-10T02:33:24Z orders INFO order 467428 saved in 13 ms
+2026-01-10T02:33:27Z orders INFO order 237346 saved in 5 ms
+2026-01-10T02:33:27Z postgres LOG: checkpoint complete: wrote 299 buffers (3.2%)
+2026-01-10T02:33:28Z web INFO GET /checkout/861654 200 33 ms
+2026-01-10T02:33:30Z orders INFO order 554882 saved in 16 ms
+2026-01-10T02:33:31Z api INFO request 321293 finished in 11 ms
+2026-01-10T02:33:33Z orders INFO order 364067 saved in 17 ms
+2026-01-10T02:33:34Z web INFO GET /checkout/352223 200 61 ms
+2026-01-10T02:33:36Z orders INFO order 371963 saved in 38 ms
+2026-01-10T02:33:39Z orders INFO order 237440 saved in 7 ms
+2026-01-10T02:33:40Z api INFO request 470969 finished in 67 ms
+2026-01-10T02:33:42Z orders INFO order 580416 saved in 37 ms
+2026-01-10T02:33:45Z orders INFO order 626017 saved in 12 ms
+2026-01-10T02:33:48Z orders INFO order 648936 saved in 36 ms
+2026-01-10T02:33:49Z web INFO GET /checkout/561504 200 43 ms
+2026-01-10T02:33:51Z orders INFO order 738115 saved in 4 ms
+2026-01-10T02:33:52Z api INFO request 257079 finished in 21 ms
+2026-01-10T02:33:54Z orders INFO order 248435 saved in 34 ms
+2026-01-10T02:33:57Z orders INFO order 226182 saved in 7 ms
+2026-01-10T02:33:58Z web INFO GET /checkout/643528 200 87 ms
+2026-01-10T02:34:00Z orders INFO order 682423 saved in 34 ms
+2026-01-10T02:34:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:34:01Z api INFO request 211263 finished in 66 ms
+2026-01-10T02:34:03Z orders INFO order 687513 saved in 7 ms
+2026-01-10T02:34:04Z web INFO GET /checkout/390368 200 25 ms
+2026-01-10T02:34:06Z orders INFO order 909774 saved in 10 ms
+2026-01-10T02:34:09Z orders INFO order 689015 saved in 5 ms
+2026-01-10T02:34:10Z api INFO request 166447 finished in 38 ms
+2026-01-10T02:34:12Z orders INFO order 441430 saved in 36 ms
+2026-01-10T02:34:15Z orders INFO order 309089 saved in 21 ms
+2026-01-10T02:34:18Z orders INFO order 659190 saved in 34 ms
+2026-01-10T02:34:21Z orders INFO order 359685 saved in 37 ms
+2026-01-10T02:34:22Z api INFO request 372202 finished in 69 ms
+2026-01-10T02:34:24Z orders INFO order 686692 saved in 16 ms
+2026-01-10T02:34:25Z api INFO request 243795 finished in 36 ms
+2026-01-10T02:34:27Z orders INFO order 227529 saved in 29 ms
+2026-01-10T02:34:27Z postgres LOG: checkpoint complete: wrote 67 buffers (3.3%)
+2026-01-10T02:34:30Z orders INFO order 549145 saved in 8 ms
+2026-01-10T02:34:31Z web INFO GET /checkout/417487 200 35 ms
+2026-01-10T02:34:33Z orders INFO order 914672 saved in 13 ms
+2026-01-10T02:34:34Z api INFO request 774714 finished in 52 ms
+2026-01-10T02:34:36Z orders INFO order 483971 saved in 13 ms
+2026-01-10T02:34:37Z web INFO GET /checkout/243921 200 79 ms
+2026-01-10T02:34:39Z orders INFO order 330254 saved in 10 ms
+2026-01-10T02:34:42Z orders INFO order 610929 saved in 14 ms
+2026-01-10T02:34:43Z api INFO request 972881 finished in 24 ms
+2026-01-10T02:34:45Z orders INFO order 269309 saved in 31 ms
+2026-01-10T02:34:46Z api INFO request 523425 finished in 31 ms
+2026-01-10T02:34:48Z orders INFO order 541740 saved in 16 ms
+2026-01-10T02:34:51Z orders INFO order 196672 saved in 27 ms
+2026-01-10T02:34:52Z web INFO GET /checkout/680963 200 78 ms
+2026-01-10T02:34:54Z orders INFO order 561853 saved in 5 ms
+2026-01-10T02:34:57Z orders INFO order 642568 saved in 22 ms
+2026-01-10T02:35:00Z orders INFO order 167413 saved in 11 ms
+2026-01-10T02:35:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:35:01Z api INFO request 926658 finished in 24 ms
+2026-01-10T02:35:03Z orders INFO order 209869 saved in 9 ms
+2026-01-10T02:35:04Z web INFO GET /checkout/141511 200 43 ms
+2026-01-10T02:35:06Z orders INFO order 383583 saved in 12 ms
+2026-01-10T02:35:07Z api INFO request 990857 finished in 68 ms
+2026-01-10T02:35:09Z orders INFO order 808809 saved in 20 ms
+2026-01-10T02:35:12Z orders INFO order 662664 saved in 36 ms
+2026-01-10T02:35:15Z orders INFO order 834440 saved in 24 ms
+2026-01-10T02:35:16Z web INFO GET /checkout/160320 200 43 ms
+2026-01-10T02:35:18Z orders INFO order 545977 saved in 8 ms
+2026-01-10T02:35:19Z web INFO GET /checkout/117649 200 31 ms
+2026-01-10T02:35:21Z orders INFO order 940568 saved in 20 ms
+2026-01-10T02:35:22Z web INFO GET /checkout/997820 200 48 ms
+2026-01-10T02:35:24Z orders INFO order 169858 saved in 20 ms
+2026-01-10T02:35:25Z api INFO request 575816 finished in 10 ms
+2026-01-10T02:35:27Z orders INFO order 455626 saved in 30 ms
+2026-01-10T02:35:27Z postgres LOG: checkpoint complete: wrote 96 buffers (1.8%)
+2026-01-10T02:35:28Z api INFO request 380871 finished in 49 ms
+2026-01-10T02:35:30Z orders INFO order 844003 saved in 19 ms
+2026-01-10T02:35:31Z api INFO request 269291 finished in 26 ms
+2026-01-10T02:35:33Z orders INFO order 152826 saved in 15 ms
+2026-01-10T02:35:34Z web INFO GET /checkout/427147 200 59 ms
+2026-01-10T02:35:36Z orders INFO order 656883 saved in 17 ms
+2026-01-10T02:35:37Z web INFO GET /checkout/624380 200 42 ms
+2026-01-10T02:35:39Z orders INFO order 383663 saved in 26 ms
+2026-01-10T02:35:40Z api INFO request 362614 finished in 12 ms
+2026-01-10T02:35:42Z orders INFO order 116091 saved in 5 ms
+2026-01-10T02:35:43Z api INFO request 677816 finished in 22 ms
+2026-01-10T02:35:45Z orders INFO order 639214 saved in 34 ms
+2026-01-10T02:35:46Z web INFO GET /checkout/568771 200 33 ms
+2026-01-10T02:35:48Z orders INFO order 790298 saved in 31 ms
+2026-01-10T02:35:51Z orders INFO order 672424 saved in 29 ms
+2026-01-10T02:35:52Z api INFO request 422733 finished in 54 ms
+2026-01-10T02:35:54Z orders INFO order 325633 saved in 18 ms
+2026-01-10T02:35:55Z web INFO GET /checkout/972715 200 37 ms
+2026-01-10T02:35:57Z orders INFO order 524356 saved in 26 ms
+2026-01-10T02:35:58Z api INFO request 977645 finished in 18 ms
+2026-01-10T02:36:00Z orders INFO order 114947 saved in 8 ms
+2026-01-10T02:36:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:36:03Z orders INFO order 368009 saved in 31 ms
+2026-01-10T02:36:04Z web INFO GET /checkout/188588 200 68 ms
+2026-01-10T02:36:06Z orders INFO order 630519 saved in 22 ms
+2026-01-10T02:36:09Z orders INFO order 826333 saved in 22 ms
+2026-01-10T02:36:10Z web INFO GET /checkout/294355 200 40 ms
+2026-01-10T02:36:12Z orders INFO order 382105 saved in 32 ms
+2026-01-10T02:36:13Z web INFO GET /checkout/481829 200 62 ms
+2026-01-10T02:36:15Z orders INFO order 673648 saved in 24 ms
+2026-01-10T02:36:16Z web INFO GET /checkout/424584 200 47 ms
+2026-01-10T02:36:18Z orders INFO order 473905 saved in 15 ms
+2026-01-10T02:36:19Z web INFO GET /checkout/500164 200 30 ms
+2026-01-10T02:36:21Z orders INFO order 597699 saved in 21 ms
+2026-01-10T02:36:24Z orders INFO order 310742 saved in 19 ms
+2026-01-10T02:36:27Z orders INFO order 105191 saved in 9 ms
+2026-01-10T02:36:27Z postgres LOG: checkpoint complete: wrote 234 buffers (3.0%)
+2026-01-10T02:36:28Z web INFO GET /checkout/194113 200 38 ms
+2026-01-10T02:36:30Z orders INFO order 513116 saved in 5 ms
+2026-01-10T02:36:31Z web INFO GET /checkout/760256 200 49 ms
+2026-01-10T02:36:33Z orders INFO order 188586 saved in 37 ms
+2026-01-10T02:36:34Z api INFO request 262793 finished in 52 ms
+2026-01-10T02:36:36Z orders INFO order 850773 saved in 28 ms
+2026-01-10T02:36:37Z api INFO request 855684 finished in 41 ms
+2026-01-10T02:36:39Z orders INFO order 256723 saved in 22 ms
+2026-01-10T02:36:40Z api INFO request 774464 finished in 19 ms
+2026-01-10T02:36:42Z orders INFO order 145915 saved in 36 ms
+2026-01-10T02:36:45Z orders INFO order 869499 saved in 36 ms
+2026-01-10T02:36:46Z web INFO GET /checkout/649199 200 84 ms
+2026-01-10T02:36:48Z orders INFO order 696093 saved in 5 ms
+2026-01-10T02:36:49Z api INFO request 712432 finished in 61 ms
+2026-01-10T02:36:51Z orders INFO order 845732 saved in 18 ms
+2026-01-10T02:36:52Z web INFO GET /checkout/143895 200 37 ms
+2026-01-10T02:36:54Z orders INFO order 768068 saved in 27 ms
+2026-01-10T02:36:55Z api INFO request 494912 finished in 63 ms
+2026-01-10T02:36:57Z orders INFO order 573312 saved in 7 ms
+2026-01-10T02:37:00Z orders INFO order 756646 saved in 38 ms
+2026-01-10T02:37:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:37:03Z orders INFO order 613062 saved in 20 ms
+2026-01-10T02:37:04Z web INFO GET /checkout/936446 200 28 ms
+2026-01-10T02:37:06Z orders INFO order 884613 saved in 36 ms
+2026-01-10T02:37:07Z api INFO request 196408 finished in 52 ms
+2026-01-10T02:37:09Z orders INFO order 651540 saved in 8 ms
+2026-01-10T02:37:10Z api INFO request 596876 finished in 26 ms
+2026-01-10T02:37:12Z orders INFO order 948527 saved in 8 ms
+2026-01-10T02:37:13Z api INFO request 346190 finished in 56 ms
+2026-01-10T02:37:15Z orders INFO order 893186 saved in 17 ms
+2026-01-10T02:37:16Z web INFO GET /checkout/781503 200 78 ms
+2026-01-10T02:37:18Z orders INFO order 617942 saved in 28 ms
+2026-01-10T02:37:19Z web INFO GET /checkout/816907 200 56 ms
+2026-01-10T02:37:21Z orders INFO order 904226 saved in 6 ms
+2026-01-10T02:37:24Z orders INFO order 773985 saved in 16 ms
+2026-01-10T02:37:25Z web INFO GET /checkout/254586 200 62 ms
+2026-01-10T02:37:27Z orders INFO order 366275 saved in 23 ms
+2026-01-10T02:37:27Z postgres LOG: checkpoint complete: wrote 98 buffers (1.7%)
+2026-01-10T02:37:30Z orders INFO order 163607 saved in 35 ms
+2026-01-10T02:37:30Z billing WARN retry 1 for invoice 825808
+2026-01-10T02:37:31Z web INFO GET /checkout/804644 200 32 ms
+2026-01-10T02:37:33Z orders INFO order 328268 saved in 35 ms
+2026-01-10T02:37:34Z web INFO GET /checkout/641626 200 56 ms
+2026-01-10T02:37:36Z orders INFO order 587234 saved in 33 ms
+2026-01-10T02:37:39Z orders INFO order 224259 saved in 16 ms
+2026-01-10T02:37:40Z web INFO GET /checkout/190024 200 80 ms
+2026-01-10T02:37:42Z orders INFO order 118354 saved in 22 ms
+2026-01-10T02:37:45Z orders INFO order 959725 saved in 36 ms
+2026-01-10T02:37:46Z api INFO request 571283 finished in 27 ms
+2026-01-10T02:37:48Z orders INFO order 505639 saved in 17 ms
+2026-01-10T02:37:49Z api INFO request 320944 finished in 14 ms
+2026-01-10T02:37:51Z orders INFO order 709717 saved in 9 ms
+2026-01-10T02:37:52Z web INFO GET /checkout/649522 200 53 ms
+2026-01-10T02:37:54Z orders INFO order 477019 saved in 12 ms
+2026-01-10T02:37:57Z orders INFO order 762352 saved in 36 ms
+2026-01-10T02:37:58Z web INFO GET /checkout/218150 200 66 ms
+2026-01-10T02:38:00Z orders INFO order 342623 saved in 35 ms
+2026-01-10T02:38:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:38:01Z api INFO request 609755 finished in 35 ms
+2026-01-10T02:38:03Z orders INFO order 126040 saved in 14 ms
+2026-01-10T02:38:04Z web INFO GET /checkout/615580 200 77 ms
+2026-01-10T02:38:06Z orders INFO order 525112 saved in 23 ms
+2026-01-10T02:38:07Z api INFO request 536397 finished in 32 ms
+2026-01-10T02:38:09Z orders INFO order 494375 saved in 24 ms
+2026-01-10T02:38:10Z web INFO GET /checkout/447418 200 20 ms
+2026-01-10T02:38:12Z orders INFO order 440312 saved in 25 ms
+2026-01-10T02:38:13Z api INFO request 225872 finished in 70 ms
+2026-01-10T02:38:15Z orders INFO order 305249 saved in 4 ms
+2026-01-10T02:38:16Z api INFO request 403911 finished in 26 ms
+2026-01-10T02:38:18Z orders INFO order 490303 saved in 8 ms
+2026-01-10T02:38:21Z orders INFO order 717796 saved in 8 ms
+2026-01-10T02:38:24Z orders INFO order 548845 saved in 21 ms
+2026-01-10T02:38:25Z api INFO request 394269 finished in 16 ms
+2026-01-10T02:38:27Z orders INFO order 154124 saved in 22 ms
+2026-01-10T02:38:27Z postgres LOG: checkpoint complete: wrote 106 buffers (1.4%)
+2026-01-10T02:38:30Z orders INFO order 557431 saved in 36 ms
+2026-01-10T02:38:31Z web INFO GET /checkout/910741 200 67 ms
+2026-01-10T02:38:33Z orders INFO order 923281 saved in 31 ms
+2026-01-10T02:38:34Z api INFO request 951404 finished in 58 ms
+2026-01-10T02:38:36Z orders INFO order 761542 saved in 29 ms
+2026-01-10T02:38:37Z api INFO request 681071 finished in 45 ms
+2026-01-10T02:38:39Z orders INFO order 313317 saved in 9 ms
+2026-01-10T02:38:40Z web INFO GET /checkout/867927 200 72 ms
+2026-01-10T02:38:42Z orders INFO order 572761 saved in 12 ms
+2026-01-10T02:38:45Z orders INFO order 400111 saved in 35 ms
+2026-01-10T02:38:46Z web INFO GET /checkout/676830 200 36 ms
+2026-01-10T02:38:48Z orders INFO order 279057 saved in 34 ms
+2026-01-10T02:38:51Z orders INFO order 395432 saved in 23 ms
+2026-01-10T02:38:52Z web INFO GET /checkout/874630 200 53 ms
+2026-01-10T02:38:54Z orders INFO order 525941 saved in 19 ms
+2026-01-10T02:38:55Z web INFO GET /checkout/684394 200 70 ms
+2026-01-10T02:38:57Z orders INFO order 225559 saved in 14 ms
+2026-01-10T02:39:00Z orders INFO order 178822 saved in 17 ms
+2026-01-10T02:39:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:39:03Z orders INFO order 951261 saved in 35 ms
+2026-01-10T02:39:06Z orders INFO order 574990 saved in 25 ms
+2026-01-10T02:39:07Z api INFO request 571817 finished in 37 ms
+2026-01-10T02:39:09Z orders INFO order 246377 saved in 16 ms
+2026-01-10T02:39:10Z web INFO GET /checkout/283181 200 63 ms
+2026-01-10T02:39:12Z orders INFO order 682876 saved in 9 ms
+2026-01-10T02:39:13Z web INFO GET /checkout/486196 200 53 ms
+2026-01-10T02:39:15Z orders INFO order 948673 saved in 16 ms
+2026-01-10T02:39:16Z api INFO request 886072 finished in 65 ms
+2026-01-10T02:39:18Z orders INFO order 532832 saved in 28 ms
+2026-01-10T02:39:21Z orders INFO order 649630 saved in 17 ms
+2026-01-10T02:39:24Z orders INFO order 454631 saved in 7 ms
+2026-01-10T02:39:27Z orders INFO order 702177 saved in 27 ms
+2026-01-10T02:39:27Z postgres LOG: checkpoint complete: wrote 352 buffers (1.1%)
+2026-01-10T02:39:28Z web INFO GET /checkout/627848 200 87 ms
+2026-01-10T02:39:30Z orders INFO order 384185 saved in 19 ms
+2026-01-10T02:39:33Z orders INFO order 777161 saved in 32 ms
+2026-01-10T02:39:36Z orders INFO order 427172 saved in 5 ms
+2026-01-10T02:39:37Z web INFO GET /checkout/545854 200 80 ms
+2026-01-10T02:39:39Z orders INFO order 715699 saved in 35 ms
+2026-01-10T02:39:40Z web INFO GET /checkout/510539 200 87 ms
+2026-01-10T02:39:42Z orders INFO order 997017 saved in 33 ms
+2026-01-10T02:39:43Z api INFO request 360534 finished in 60 ms
+2026-01-10T02:39:45Z orders INFO order 214343 saved in 18 ms
+2026-01-10T02:39:46Z web INFO GET /checkout/647740 200 33 ms
+2026-01-10T02:39:48Z orders INFO order 965489 saved in 33 ms
+2026-01-10T02:39:49Z web INFO GET /checkout/914598 200 25 ms
+2026-01-10T02:39:51Z orders INFO order 101432 saved in 12 ms
+2026-01-10T02:39:52Z web INFO GET /checkout/139417 200 58 ms
+2026-01-10T02:39:54Z orders INFO order 234182 saved in 20 ms
+2026-01-10T02:39:57Z orders INFO order 558679 saved in 11 ms
+2026-01-10T02:39:58Z web INFO GET /checkout/414939 200 87 ms
+2026-01-10T02:40:00Z orders INFO order 711205 saved in 16 ms
+2026-01-10T02:40:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:40:03Z orders INFO order 334443 saved in 4 ms
+2026-01-10T02:40:04Z web INFO GET /checkout/416167 200 78 ms
+2026-01-10T02:40:06Z orders INFO order 392137 saved in 24 ms
+2026-01-10T02:40:09Z orders INFO order 354130 saved in 34 ms
+2026-01-10T02:40:12Z orders INFO order 673573 saved in 19 ms
+2026-01-10T02:40:13Z web INFO GET /checkout/531814 200 59 ms
+2026-01-10T02:40:15Z orders INFO order 157995 saved in 5 ms
+2026-01-10T02:40:16Z web INFO GET /checkout/807225 200 73 ms
+2026-01-10T02:40:18Z orders INFO order 185031 saved in 20 ms
+2026-01-10T02:40:19Z web INFO GET /checkout/544934 200 67 ms
+2026-01-10T02:40:21Z orders INFO order 337802 saved in 35 ms
+2026-01-10T02:40:22Z web INFO GET /checkout/454472 200 73 ms
+2026-01-10T02:40:24Z orders INFO order 479919 saved in 29 ms
+2026-01-10T02:40:25Z web INFO GET /checkout/935782 200 57 ms
+2026-01-10T02:40:27Z orders INFO order 875033 saved in 36 ms
+2026-01-10T02:40:27Z postgres LOG: checkpoint complete: wrote 189 buffers (1.3%)
+2026-01-10T02:40:28Z web INFO GET /checkout/619774 200 45 ms
+2026-01-10T02:40:30Z orders INFO order 587707 saved in 18 ms
+2026-01-10T02:40:31Z web INFO GET /checkout/409259 200 33 ms
+2026-01-10T02:40:33Z orders INFO order 753888 saved in 35 ms
+2026-01-10T02:40:36Z orders INFO order 334172 saved in 35 ms
+2026-01-10T02:40:39Z orders INFO order 797611 saved in 7 ms
+2026-01-10T02:40:40Z api INFO request 253493 finished in 69 ms
+2026-01-10T02:40:42Z orders INFO order 512572 saved in 7 ms
+2026-01-10T02:40:43Z web INFO GET /checkout/725084 200 38 ms
+2026-01-10T02:40:45Z orders INFO order 535562 saved in 7 ms
+2026-01-10T02:40:46Z api INFO request 293047 finished in 35 ms
+2026-01-10T02:40:48Z orders INFO order 571483 saved in 24 ms
+2026-01-10T02:40:49Z api INFO request 183216 finished in 69 ms
+2026-01-10T02:40:51Z orders INFO order 273679 saved in 25 ms
+2026-01-10T02:40:52Z web INFO GET /checkout/784162 200 87 ms
+2026-01-10T02:40:54Z orders INFO order 882561 saved in 33 ms
+2026-01-10T02:40:55Z web INFO GET /checkout/796705 200 68 ms
+2026-01-10T02:40:57Z orders INFO order 979888 saved in 27 ms
+2026-01-10T02:40:58Z api INFO request 563926 finished in 20 ms
+2026-01-10T02:41:00Z orders INFO order 214250 saved in 4 ms
+2026-01-10T02:41:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:41:01Z web INFO GET /checkout/184686 200 64 ms
+2026-01-10T02:41:03Z orders INFO order 540593 saved in 11 ms
+2026-01-10T02:41:06Z orders INFO order 895664 saved in 17 ms
+2026-01-10T02:41:09Z orders INFO order 906074 saved in 23 ms
+2026-01-10T02:41:10Z api INFO request 553455 finished in 15 ms
+2026-01-10T02:41:12Z orders INFO order 151650 saved in 34 ms
+2026-01-10T02:41:13Z web INFO GET /checkout/667834 200 77 ms
+2026-01-10T02:41:15Z orders INFO order 302402 saved in 24 ms
+2026-01-10T02:41:18Z orders INFO order 597585 saved in 5 ms
+2026-01-10T02:41:21Z orders INFO order 360060 saved in 29 ms
+2026-01-10T02:41:22Z web INFO GET /checkout/136547 200 79 ms
+2026-01-10T02:41:24Z orders INFO order 165619 saved in 7 ms
+2026-01-10T02:41:25Z web INFO GET /checkout/883587 200 28 ms
+2026-01-10T02:41:27Z orders INFO order 735034 saved in 25 ms
+2026-01-10T02:41:27Z postgres LOG: checkpoint complete: wrote 201 buffers (3.0%)
+2026-01-10T02:41:30Z orders INFO order 374907 saved in 24 ms
+2026-01-10T02:41:31Z api INFO request 411852 finished in 10 ms
+2026-01-10T02:41:33Z orders INFO order 856623 saved in 8 ms
+2026-01-10T02:41:34Z web INFO GET /checkout/345226 200 33 ms
+2026-01-10T02:41:36Z orders INFO order 598271 saved in 33 ms
+2026-01-10T02:41:37Z api INFO request 505290 finished in 60 ms
+2026-01-10T02:41:39Z orders INFO order 363241 saved in 31 ms
+2026-01-10T02:41:40Z api INFO request 239153 finished in 69 ms
+2026-01-10T02:41:42Z orders INFO order 620660 saved in 15 ms
+2026-01-10T02:41:43Z web INFO GET /checkout/874360 200 58 ms
+2026-01-10T02:41:45Z orders INFO order 962721 saved in 13 ms
+2026-01-10T02:41:48Z orders INFO order 443723 saved in 24 ms
+2026-01-10T02:41:51Z orders INFO order 921908 saved in 9 ms
+2026-01-10T02:41:54Z orders INFO order 510711 saved in 14 ms
+2026-01-10T02:41:55Z web INFO GET /checkout/167877 200 24 ms
+2026-01-10T02:41:57Z orders INFO order 605088 saved in 38 ms
+2026-01-10T02:41:58Z web INFO GET /checkout/547274 200 33 ms
+2026-01-10T02:42:00Z orders INFO order 175670 saved in 20 ms
+2026-01-10T02:42:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:42:03Z orders INFO order 318461 saved in 10 ms
+2026-01-10T02:42:06Z orders INFO order 844249 saved in 32 ms
+2026-01-10T02:42:07Z web INFO GET /checkout/239388 200 73 ms
+2026-01-10T02:42:09Z orders INFO order 583313 saved in 19 ms
+2026-01-10T02:42:10Z api INFO request 988130 finished in 59 ms
+2026-01-10T02:42:12Z orders INFO order 796700 saved in 11 ms
+2026-01-10T02:42:13Z api INFO request 408201 finished in 28 ms
+2026-01-10T02:42:15Z orders INFO order 392968 saved in 21 ms
+2026-01-10T02:42:18Z orders INFO order 873919 saved in 20 ms
+2026-01-10T02:42:19Z web INFO GET /checkout/359448 200 43 ms
+2026-01-10T02:42:21Z orders INFO order 357257 saved in 19 ms
+2026-01-10T02:42:22Z web INFO GET /checkout/706371 200 44 ms
+2026-01-10T02:42:24Z orders INFO order 442190 saved in 8 ms
+2026-01-10T02:42:27Z orders INFO order 357896 saved in 36 ms
+2026-01-10T02:42:27Z postgres LOG: checkpoint complete: wrote 362 buffers (1.7%)
+2026-01-10T02:42:30Z orders INFO order 138821 saved in 10 ms
+2026-01-10T02:42:30Z billing WARN retry 1 for invoice 981387
+2026-01-10T02:42:31Z web INFO GET /checkout/958891 200 49 ms
+2026-01-10T02:42:33Z orders INFO order 570073 saved in 27 ms
+2026-01-10T02:42:34Z web INFO GET /checkout/407943 200 49 ms
+2026-01-10T02:42:36Z orders INFO order 225007 saved in 7 ms
+2026-01-10T02:42:37Z web INFO GET /checkout/968142 200 44 ms
+2026-01-10T02:42:39Z orders INFO order 178765 saved in 27 ms
+2026-01-10T02:42:42Z orders INFO order 286393 saved in 32 ms
+2026-01-10T02:42:45Z orders INFO order 912644 saved in 4 ms
+2026-01-10T02:42:46Z web INFO GET /checkout/725105 200 64 ms
+2026-01-10T02:42:48Z orders INFO order 328217 saved in 6 ms
+2026-01-10T02:42:51Z orders INFO order 248236 saved in 6 ms
+2026-01-10T02:42:52Z web INFO GET /checkout/367296 200 24 ms
+2026-01-10T02:42:54Z orders INFO order 728540 saved in 17 ms
+2026-01-10T02:42:55Z api INFO request 958608 finished in 30 ms
+2026-01-10T02:42:57Z orders INFO order 528862 saved in 27 ms
+2026-01-10T02:42:58Z web INFO GET /checkout/427360 200 29 ms
+2026-01-10T02:43:00Z orders INFO order 313288 saved in 6 ms
+2026-01-10T02:43:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:43:01Z api INFO request 674666 finished in 40 ms
+2026-01-10T02:43:03Z orders INFO order 166344 saved in 30 ms
+2026-01-10T02:43:04Z web INFO GET /checkout/514498 200 90 ms
+2026-01-10T02:43:06Z orders INFO order 262059 saved in 38 ms
+2026-01-10T02:43:07Z web INFO GET /checkout/271640 200 70 ms
+2026-01-10T02:43:09Z orders INFO order 829185 saved in 21 ms
+2026-01-10T02:43:12Z orders INFO order 397062 saved in 23 ms
+2026-01-10T02:43:15Z orders INFO order 153855 saved in 23 ms
+2026-01-10T02:43:16Z api INFO request 474532 finished in 36 ms
+2026-01-10T02:43:18Z orders INFO order 536674 saved in 5 ms
+2026-01-10T02:43:19Z api INFO request 941188 finished in 33 ms
+2026-01-10T02:43:21Z orders INFO order 775784 saved in 16 ms
+2026-01-10T02:43:24Z orders INFO order 524645 saved in 17 ms
+2026-01-10T02:43:25Z api INFO request 555254 finished in 67 ms
+2026-01-10T02:43:27Z orders INFO order 264172 saved in 31 ms
+2026-01-10T02:43:27Z postgres LOG: checkpoint complete: wrote 325 buffers (2.7%)
+2026-01-10T02:43:28Z web INFO GET /checkout/194883 200 71 ms
+2026-01-10T02:43:30Z orders INFO order 910606 saved in 14 ms
+2026-01-10T02:43:31Z web INFO GET /checkout/154206 200 90 ms
+2026-01-10T02:43:33Z orders INFO order 249418 saved in 29 ms
+2026-01-10T02:43:34Z web INFO GET /checkout/752418 200 67 ms
+2026-01-10T02:43:36Z orders INFO order 873061 saved in 36 ms
+2026-01-10T02:43:37Z web INFO GET /checkout/464846 200 56 ms
+2026-01-10T02:43:39Z orders INFO order 269675 saved in 37 ms
+2026-01-10T02:43:40Z web INFO GET /checkout/170356 200 33 ms
+2026-01-10T02:43:42Z orders INFO order 502375 saved in 35 ms
+2026-01-10T02:43:43Z api INFO request 930624 finished in 61 ms
+2026-01-10T02:43:45Z orders INFO order 306927 saved in 23 ms
+2026-01-10T02:43:46Z web INFO GET /checkout/145610 200 81 ms
+2026-01-10T02:43:48Z orders INFO order 429804 saved in 7 ms
+2026-01-10T02:43:51Z orders INFO order 767279 saved in 28 ms
+2026-01-10T02:43:52Z web INFO GET /checkout/846911 200 40 ms
+2026-01-10T02:43:54Z orders INFO order 771428 saved in 18 ms
+2026-01-10T02:43:57Z orders INFO order 744590 saved in 16 ms
+2026-01-10T02:43:58Z api INFO request 291853 finished in 46 ms
+2026-01-10T02:44:00Z orders INFO order 328733 saved in 6 ms
+2026-01-10T02:44:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:44:03Z orders INFO order 643049 saved in 14 ms
+2026-01-10T02:44:06Z orders INFO order 229034 saved in 13 ms
+2026-01-10T02:44:07Z web INFO GET /checkout/860094 200 44 ms
+2026-01-10T02:44:09Z orders INFO order 143095 saved in 6 ms
+2026-01-10T02:44:12Z orders INFO order 439951 saved in 11 ms
+2026-01-10T02:44:15Z orders INFO order 577871 saved in 23 ms
+2026-01-10T02:44:18Z orders INFO order 423183 saved in 19 ms
+2026-01-10T02:44:21Z orders INFO order 790846 saved in 27 ms
+2026-01-10T02:44:24Z orders INFO order 559646 saved in 15 ms
+2026-01-10T02:44:25Z web INFO GET /checkout/748955 200 82 ms
+2026-01-10T02:44:27Z orders INFO order 587874 saved in 19 ms
+2026-01-10T02:44:27Z postgres LOG: checkpoint complete: wrote 346 buffers (2.2%)
+2026-01-10T02:44:30Z orders INFO order 949901 saved in 34 ms
+2026-01-10T02:44:33Z orders INFO order 170381 saved in 12 ms
+2026-01-10T02:44:36Z orders INFO order 483078 saved in 9 ms
+2026-01-10T02:44:37Z api INFO request 628840 finished in 42 ms
+2026-01-10T02:44:39Z orders INFO order 789014 saved in 6 ms
+2026-01-10T02:44:40Z web INFO GET /checkout/236599 200 30 ms
+2026-01-10T02:44:42Z orders INFO order 869109 saved in 24 ms
+2026-01-10T02:44:43Z api INFO request 636327 finished in 15 ms
+2026-01-10T02:44:45Z orders INFO order 156900 saved in 36 ms
+2026-01-10T02:44:46Z api INFO request 784453 finished in 70 ms
+2026-01-10T02:44:48Z orders INFO order 922338 saved in 12 ms
+2026-01-10T02:44:49Z web INFO GET /checkout/169605 200 34 ms
+2026-01-10T02:44:51Z orders INFO order 303116 saved in 12 ms
+2026-01-10T02:44:52Z api INFO request 615763 finished in 28 ms
+2026-01-10T02:44:54Z orders INFO order 950389 saved in 14 ms
+2026-01-10T02:44:57Z orders INFO order 856106 saved in 18 ms
+2026-01-10T02:44:58Z web INFO GET /checkout/467942 200 52 ms
+2026-01-10T02:45:00Z orders INFO order 266479 saved in 24 ms
+2026-01-10T02:45:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:45:01Z api INFO request 388350 finished in 67 ms
+2026-01-10T02:45:03Z orders INFO order 955246 saved in 33 ms
+2026-01-10T02:45:04Z web INFO GET /checkout/626613 200 81 ms
+2026-01-10T02:45:06Z orders INFO order 318442 saved in 20 ms
+2026-01-10T02:45:09Z orders INFO order 348931 saved in 24 ms
+2026-01-10T02:45:12Z orders INFO order 308605 saved in 15 ms
+2026-01-10T02:45:15Z orders INFO order 767493 saved in 21 ms
+2026-01-10T02:45:18Z orders INFO order 495146 saved in 14 ms
+2026-01-10T02:45:19Z api INFO request 377181 finished in 17 ms
+2026-01-10T02:45:21Z orders INFO order 905585 saved in 37 ms
+2026-01-10T02:45:22Z web INFO GET /checkout/999981 200 66 ms
+2026-01-10T02:45:24Z orders INFO order 575045 saved in 37 ms
+2026-01-10T02:45:27Z orders INFO order 209690 saved in 20 ms
+2026-01-10T02:45:27Z postgres LOG: checkpoint complete: wrote 231 buffers (3.5%)
+2026-01-10T02:45:28Z api INFO request 760368 finished in 64 ms
+2026-01-10T02:45:30Z orders INFO order 377614 saved in 28 ms
+2026-01-10T02:45:31Z api INFO request 705406 finished in 19 ms
+2026-01-10T02:45:33Z orders INFO order 477750 saved in 25 ms
+2026-01-10T02:45:34Z api INFO request 563765 finished in 24 ms
+2026-01-10T02:45:36Z orders INFO order 285342 saved in 7 ms
+2026-01-10T02:45:37Z web INFO GET /checkout/641177 200 52 ms
+2026-01-10T02:45:39Z orders INFO order 425134 saved in 24 ms
+2026-01-10T02:45:40Z api INFO request 883411 finished in 12 ms
+2026-01-10T02:45:42Z orders INFO order 332403 saved in 13 ms
+2026-01-10T02:45:43Z web INFO GET /checkout/756008 200 75 ms
+2026-01-10T02:45:45Z orders INFO order 537976 saved in 36 ms
+2026-01-10T02:45:48Z orders INFO order 150097 saved in 12 ms
+2026-01-10T02:45:51Z orders INFO order 742273 saved in 6 ms
+2026-01-10T02:45:52Z web INFO GET /checkout/102742 200 65 ms
+2026-01-10T02:45:54Z orders INFO order 418493 saved in 10 ms
+2026-01-10T02:45:57Z orders INFO order 660058 saved in 18 ms
+2026-01-10T02:46:00Z orders INFO order 415783 saved in 12 ms
+2026-01-10T02:46:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:46:01Z web INFO GET /checkout/754237 200 80 ms
+2026-01-10T02:46:03Z orders INFO order 266328 saved in 12 ms
+2026-01-10T02:46:04Z web INFO GET /checkout/940436 200 51 ms
+2026-01-10T02:46:06Z orders INFO order 841838 saved in 13 ms
+2026-01-10T02:46:09Z orders INFO order 166761 saved in 13 ms
+2026-01-10T02:46:10Z api INFO request 920150 finished in 27 ms
+2026-01-10T02:46:12Z orders INFO order 521478 saved in 20 ms
+2026-01-10T02:46:13Z api INFO request 158857 finished in 51 ms
+2026-01-10T02:46:15Z orders INFO order 960755 saved in 26 ms
+2026-01-10T02:46:18Z orders INFO order 706572 saved in 32 ms
+2026-01-10T02:46:21Z orders INFO order 642724 saved in 35 ms
+2026-01-10T02:46:22Z web INFO GET /checkout/100418 200 25 ms
+2026-01-10T02:46:24Z orders INFO order 164517 saved in 38 ms
+2026-01-10T02:46:25Z web INFO GET /checkout/294676 200 50 ms
+2026-01-10T02:46:27Z orders INFO order 266950 saved in 7 ms
+2026-01-10T02:46:27Z postgres LOG: checkpoint complete: wrote 343 buffers (3.3%)
+2026-01-10T02:46:28Z api INFO request 210014 finished in 10 ms
+2026-01-10T02:46:30Z orders INFO order 249177 saved in 30 ms
+2026-01-10T02:46:31Z web INFO GET /checkout/737621 200 84 ms
+2026-01-10T02:46:33Z orders INFO order 779054 saved in 30 ms
+2026-01-10T02:46:34Z api INFO request 283122 finished in 42 ms
+2026-01-10T02:46:36Z orders INFO order 424411 saved in 8 ms
+2026-01-10T02:46:37Z web INFO GET /checkout/150846 200 81 ms
+2026-01-10T02:46:39Z orders INFO order 850149 saved in 38 ms
+2026-01-10T02:46:40Z web INFO GET /checkout/985451 200 75 ms
+2026-01-10T02:46:42Z orders INFO order 881385 saved in 33 ms
+2026-01-10T02:46:43Z web INFO GET /checkout/787374 200 77 ms
+2026-01-10T02:46:45Z orders INFO order 283911 saved in 18 ms
+2026-01-10T02:46:46Z api INFO request 374125 finished in 24 ms
+2026-01-10T02:46:48Z orders INFO order 775303 saved in 6 ms
+2026-01-10T02:46:49Z web INFO GET /checkout/886069 200 53 ms
+2026-01-10T02:46:51Z orders INFO order 846255 saved in 7 ms
+2026-01-10T02:46:52Z web INFO GET /checkout/680688 200 75 ms
+2026-01-10T02:46:54Z orders INFO order 819043 saved in 37 ms
+2026-01-10T02:46:55Z api INFO request 409976 finished in 51 ms
+2026-01-10T02:46:57Z orders INFO order 327536 saved in 9 ms
+2026-01-10T02:46:58Z api INFO request 115967 finished in 20 ms
+2026-01-10T02:47:00Z orders INFO order 373016 saved in 19 ms
+2026-01-10T02:47:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:47:01Z api INFO request 312626 finished in 70 ms
+2026-01-10T02:47:03Z orders INFO order 266918 saved in 24 ms
+2026-01-10T02:47:04Z web INFO GET /checkout/507589 200 62 ms
+2026-01-10T02:47:06Z orders INFO order 730436 saved in 19 ms
+2026-01-10T02:47:09Z orders INFO order 993311 saved in 38 ms
+2026-01-10T02:47:12Z orders INFO order 980501 saved in 37 ms
+2026-01-10T02:47:15Z orders INFO order 999177 saved in 5 ms
+2026-01-10T02:47:18Z orders INFO order 859822 saved in 18 ms
+2026-01-10T02:47:21Z orders INFO order 422700 saved in 17 ms
+2026-01-10T02:47:24Z orders INFO order 713765 saved in 8 ms
+2026-01-10T02:47:27Z orders INFO order 279879 saved in 13 ms
+2026-01-10T02:47:27Z postgres LOG: checkpoint complete: wrote 348 buffers (1.5%)
+2026-01-10T02:47:28Z web INFO GET /checkout/217328 200 33 ms
+2026-01-10T02:47:30Z orders INFO order 248731 saved in 5 ms
+2026-01-10T02:47:30Z billing WARN retry 1 for invoice 830865
+2026-01-10T02:47:31Z web INFO GET /checkout/245125 200 25 ms
+2026-01-10T02:47:33Z orders INFO order 171122 saved in 6 ms
+2026-01-10T02:47:34Z web INFO GET /checkout/719155 200 66 ms
+2026-01-10T02:47:36Z orders INFO order 308993 saved in 38 ms
+2026-01-10T02:47:37Z api INFO request 169151 finished in 66 ms
+2026-01-10T02:47:39Z orders INFO order 892484 saved in 28 ms
+2026-01-10T02:47:40Z web INFO GET /checkout/315716 200 46 ms
+2026-01-10T02:47:42Z orders INFO order 217408 saved in 6 ms
+2026-01-10T02:47:43Z web INFO GET /checkout/988895 200 31 ms
+2026-01-10T02:47:45Z orders INFO order 965138 saved in 22 ms
+2026-01-10T02:47:48Z orders INFO order 239097 saved in 10 ms
+2026-01-10T02:47:49Z api INFO request 777715 finished in 23 ms
+2026-01-10T02:47:51Z orders INFO order 408763 saved in 24 ms
+2026-01-10T02:47:52Z web INFO GET /checkout/373845 200 22 ms
+2026-01-10T02:47:54Z orders INFO order 467946 saved in 20 ms
+2026-01-10T02:47:55Z api INFO request 150759 finished in 55 ms
+2026-01-10T02:47:57Z orders INFO order 896762 saved in 27 ms
+2026-01-10T02:47:58Z api INFO request 906603 finished in 48 ms
+2026-01-10T02:48:00Z orders INFO order 628206 saved in 34 ms
+2026-01-10T02:48:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:48:01Z api INFO request 748309 finished in 57 ms
+2026-01-10T02:48:03Z orders INFO order 132486 saved in 30 ms
+2026-01-10T02:48:04Z web INFO GET /checkout/643814 200 32 ms
+2026-01-10T02:48:06Z orders INFO order 463626 saved in 34 ms
+2026-01-10T02:48:07Z api INFO request 664008 finished in 46 ms
+2026-01-10T02:48:09Z orders INFO order 327094 saved in 9 ms
+2026-01-10T02:48:12Z orders INFO order 401056 saved in 14 ms
+2026-01-10T02:48:15Z orders INFO order 648987 saved in 16 ms
+2026-01-10T02:48:16Z web INFO GET /checkout/886975 200 26 ms
+2026-01-10T02:48:18Z orders INFO order 104573 saved in 26 ms
+2026-01-10T02:48:21Z orders INFO order 615358 saved in 15 ms
+2026-01-10T02:48:22Z api INFO request 721338 finished in 32 ms
+2026-01-10T02:48:24Z orders INFO order 972243 saved in 36 ms
+2026-01-10T02:48:25Z web INFO GET /checkout/266613 200 56 ms
+2026-01-10T02:48:27Z orders INFO order 954842 saved in 17 ms
+2026-01-10T02:48:27Z postgres LOG: checkpoint complete: wrote 114 buffers (1.1%)
+2026-01-10T02:48:28Z api INFO request 342774 finished in 41 ms
+2026-01-10T02:48:30Z orders INFO order 614108 saved in 10 ms
+2026-01-10T02:48:33Z orders INFO order 472891 saved in 10 ms
+2026-01-10T02:48:36Z orders INFO order 513767 saved in 9 ms
+2026-01-10T02:48:39Z orders INFO order 777236 saved in 5 ms
+2026-01-10T02:48:42Z orders INFO order 417866 saved in 20 ms
+2026-01-10T02:48:45Z orders INFO order 671407 saved in 36 ms
+2026-01-10T02:48:46Z web INFO GET /checkout/761383 200 49 ms
+2026-01-10T02:48:48Z orders INFO order 583297 saved in 12 ms
+2026-01-10T02:48:51Z orders INFO order 891125 saved in 6 ms
+2026-01-10T02:48:52Z web INFO GET /checkout/442528 200 86 ms
+2026-01-10T02:48:54Z orders INFO order 262871 saved in 32 ms
+2026-01-10T02:48:57Z orders INFO order 878030 saved in 24 ms
+2026-01-10T02:48:58Z web INFO GET /checkout/560113 200 52 ms
+2026-01-10T02:49:00Z orders INFO order 707303 saved in 18 ms
+2026-01-10T02:49:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:49:01Z web INFO GET /checkout/584460 200 50 ms
+2026-01-10T02:49:03Z orders INFO order 632365 saved in 16 ms
+2026-01-10T02:49:04Z web INFO GET /checkout/891396 200 39 ms
+2026-01-10T02:49:06Z orders INFO order 858472 saved in 13 ms
+2026-01-10T02:49:07Z api INFO request 858288 finished in 30 ms
+2026-01-10T02:49:09Z orders INFO order 732181 saved in 37 ms
+2026-01-10T02:49:10Z web INFO GET /checkout/347687 200 61 ms
+2026-01-10T02:49:12Z orders INFO order 298467 saved in 20 ms
+2026-01-10T02:49:13Z api INFO request 864131 finished in 16 ms
+2026-01-10T02:49:15Z orders INFO order 272597 saved in 10 ms
+2026-01-10T02:49:16Z web INFO GET /checkout/258293 200 38 ms
+2026-01-10T02:49:18Z orders INFO order 933500 saved in 23 ms
+2026-01-10T02:49:19Z api INFO request 556049 finished in 27 ms
+2026-01-10T02:49:21Z orders INFO order 305721 saved in 10 ms
+2026-01-10T02:49:24Z orders INFO order 212061 saved in 21 ms
+2026-01-10T02:49:25Z web INFO GET /checkout/507205 200 79 ms
+2026-01-10T02:49:27Z orders INFO order 135579 saved in 4 ms
+2026-01-10T02:49:27Z postgres LOG: checkpoint complete: wrote 253 buffers (3.3%)
+2026-01-10T02:49:30Z orders INFO order 624798 saved in 22 ms
+2026-01-10T02:49:33Z orders INFO order 248701 saved in 20 ms
+2026-01-10T02:49:36Z orders INFO order 524372 saved in 4 ms
+2026-01-10T02:49:37Z api INFO request 994321 finished in 37 ms
+2026-01-10T02:49:39Z orders INFO order 835221 saved in 30 ms
+2026-01-10T02:49:40Z api INFO request 800339 finished in 56 ms
+2026-01-10T02:49:42Z orders INFO order 784180 saved in 18 ms
+2026-01-10T02:49:45Z orders INFO order 772702 saved in 11 ms
+2026-01-10T02:49:48Z orders INFO order 428219 saved in 20 ms
+2026-01-10T02:49:51Z orders INFO order 202620 saved in 30 ms
+2026-01-10T02:49:52Z web INFO GET /checkout/519568 200 40 ms
+2026-01-10T02:49:54Z orders INFO order 362207 saved in 31 ms
+2026-01-10T02:49:57Z orders INFO order 120612 saved in 30 ms
+2026-01-10T02:50:00Z orders INFO order 793216 saved in 15 ms
+2026-01-10T02:50:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:50:01Z api INFO request 443989 finished in 59 ms
+2026-01-10T02:50:03Z orders INFO order 111148 saved in 28 ms
+2026-01-10T02:50:04Z api INFO request 211547 finished in 12 ms
+2026-01-10T02:50:06Z orders INFO order 363426 saved in 38 ms
+2026-01-10T02:50:07Z web INFO GET /checkout/851006 200 45 ms
+2026-01-10T02:50:09Z orders INFO order 644441 saved in 26 ms
+2026-01-10T02:50:10Z web INFO GET /checkout/702470 200 78 ms
+2026-01-10T02:50:12Z orders INFO order 667316 saved in 17 ms
+2026-01-10T02:50:13Z api INFO request 637071 finished in 11 ms
+2026-01-10T02:50:15Z orders INFO order 770314 saved in 27 ms
+2026-01-10T02:50:18Z orders INFO order 530281 saved in 33 ms
+2026-01-10T02:50:19Z web INFO GET /checkout/817603 200 43 ms
+2026-01-10T02:50:21Z orders INFO order 511558 saved in 36 ms
+2026-01-10T02:50:22Z api INFO request 228340 finished in 56 ms
+2026-01-10T02:50:24Z orders INFO order 743828 saved in 26 ms
+2026-01-10T02:50:27Z orders INFO order 364721 saved in 21 ms
+2026-01-10T02:50:27Z postgres LOG: checkpoint complete: wrote 61 buffers (1.1%)
+2026-01-10T02:50:30Z orders INFO order 538915 saved in 30 ms
+2026-01-10T02:50:33Z orders INFO order 807667 saved in 26 ms
+2026-01-10T02:50:36Z orders INFO order 214565 saved in 18 ms
+2026-01-10T02:50:37Z web INFO GET /checkout/519931 200 87 ms
+2026-01-10T02:50:39Z orders INFO order 329547 saved in 29 ms
+2026-01-10T02:50:42Z orders INFO order 272525 saved in 12 ms
+2026-01-10T02:50:43Z api INFO request 172241 finished in 61 ms
+2026-01-10T02:50:45Z orders INFO order 937176 saved in 16 ms
+2026-01-10T02:50:48Z orders INFO order 689356 saved in 18 ms
+2026-01-10T02:50:49Z api INFO request 253368 finished in 32 ms
+2026-01-10T02:50:51Z orders INFO order 798391 saved in 30 ms
+2026-01-10T02:50:54Z orders INFO order 408640 saved in 12 ms
+2026-01-10T02:50:55Z api INFO request 592203 finished in 32 ms
+2026-01-10T02:50:57Z orders INFO order 921657 saved in 18 ms
+2026-01-10T02:50:58Z web INFO GET /checkout/494420 200 52 ms
+2026-01-10T02:51:00Z orders INFO order 546802 saved in 15 ms
+2026-01-10T02:51:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:51:03Z orders INFO order 944561 saved in 21 ms
+2026-01-10T02:51:06Z orders INFO order 786190 saved in 23 ms
+2026-01-10T02:51:07Z web INFO GET /checkout/608474 200 74 ms
+2026-01-10T02:51:09Z orders INFO order 753644 saved in 9 ms
+2026-01-10T02:51:12Z orders INFO order 480037 saved in 13 ms
+2026-01-10T02:51:13Z api INFO request 995951 finished in 34 ms
+2026-01-10T02:51:15Z orders INFO order 159834 saved in 9 ms
+2026-01-10T02:51:16Z api INFO request 440473 finished in 60 ms
+2026-01-10T02:51:18Z orders INFO order 247221 saved in 37 ms
+2026-01-10T02:51:19Z api INFO request 763918 finished in 47 ms
+2026-01-10T02:51:21Z orders INFO order 115713 saved in 4 ms
+2026-01-10T02:51:22Z web INFO GET /checkout/175497 200 57 ms
+2026-01-10T02:51:24Z orders INFO order 362171 saved in 10 ms
+2026-01-10T02:51:27Z orders INFO order 995666 saved in 18 ms
+2026-01-10T02:51:27Z postgres LOG: checkpoint complete: wrote 108 buffers (1.6%)
+2026-01-10T02:51:28Z web INFO GET /checkout/573914 200 64 ms
+2026-01-10T02:51:30Z orders INFO order 930130 saved in 38 ms
+2026-01-10T02:51:31Z web INFO GET /checkout/821447 200 31 ms
+2026-01-10T02:51:33Z orders INFO order 800928 saved in 23 ms
+2026-01-10T02:51:34Z web INFO GET /checkout/826445 200 47 ms
+2026-01-10T02:51:36Z orders INFO order 656579 saved in 9 ms
+2026-01-10T02:51:37Z api INFO request 559890 finished in 52 ms
+2026-01-10T02:51:39Z orders INFO order 222663 saved in 11 ms
+2026-01-10T02:51:40Z web INFO GET /checkout/345551 200 37 ms
+2026-01-10T02:51:42Z orders INFO order 596229 saved in 35 ms
+2026-01-10T02:51:45Z orders INFO order 607899 saved in 33 ms
+2026-01-10T02:51:46Z api INFO request 834445 finished in 41 ms
+2026-01-10T02:51:48Z orders INFO order 358543 saved in 35 ms
+2026-01-10T02:51:49Z web INFO GET /checkout/728727 200 20 ms
+2026-01-10T02:51:51Z orders INFO order 268146 saved in 24 ms
+2026-01-10T02:51:54Z orders INFO order 689896 saved in 35 ms
+2026-01-10T02:51:57Z orders INFO order 981397 saved in 33 ms
+2026-01-10T02:52:00Z orders INFO order 539161 saved in 8 ms
+2026-01-10T02:52:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:52:01Z web INFO GET /checkout/477880 200 23 ms
+2026-01-10T02:52:03Z orders INFO order 121558 saved in 6 ms
+2026-01-10T02:52:06Z orders INFO order 446508 saved in 10 ms
+2026-01-10T02:52:09Z orders INFO order 608219 saved in 13 ms
+2026-01-10T02:52:10Z web INFO GET /checkout/853070 200 73 ms
+2026-01-10T02:52:12Z orders INFO order 755651 saved in 12 ms
+2026-01-10T02:52:13Z web INFO GET /checkout/791036 200 66 ms
+2026-01-10T02:52:15Z orders INFO order 457890 saved in 34 ms
+2026-01-10T02:52:16Z api INFO request 681042 finished in 59 ms
+2026-01-10T02:52:18Z orders INFO order 320961 saved in 22 ms
+2026-01-10T02:52:21Z orders INFO order 542906 saved in 20 ms
+2026-01-10T02:52:24Z orders INFO order 966883 saved in 22 ms
+2026-01-10T02:52:25Z web INFO GET /checkout/967942 200 83 ms
+2026-01-10T02:52:27Z orders INFO order 523341 saved in 25 ms
+2026-01-10T02:52:27Z postgres LOG: checkpoint complete: wrote 169 buffers (3.5%)
+2026-01-10T02:52:30Z orders INFO order 313418 saved in 35 ms
+2026-01-10T02:52:30Z billing WARN retry 1 for invoice 432497
+2026-01-10T02:52:31Z api INFO request 446969 finished in 22 ms
+2026-01-10T02:52:33Z orders INFO order 847824 saved in 23 ms
+2026-01-10T02:52:34Z web INFO GET /checkout/765657 200 31 ms
+2026-01-10T02:52:36Z orders INFO order 922309 saved in 6 ms
+2026-01-10T02:52:39Z orders INFO order 681219 saved in 29 ms
+2026-01-10T02:52:42Z orders INFO order 152113 saved in 29 ms
+2026-01-10T02:52:43Z web INFO GET /checkout/106512 200 25 ms
+2026-01-10T02:52:45Z orders INFO order 299167 saved in 34 ms
+2026-01-10T02:52:48Z orders INFO order 789978 saved in 7 ms
+2026-01-10T02:52:49Z api INFO request 670058 finished in 49 ms
+2026-01-10T02:52:51Z orders INFO order 494310 saved in 13 ms
+2026-01-10T02:52:54Z orders INFO order 830232 saved in 9 ms
+2026-01-10T02:52:55Z web INFO GET /checkout/799402 200 78 ms
+2026-01-10T02:52:57Z orders INFO order 755651 saved in 15 ms
+2026-01-10T02:52:58Z web INFO GET /checkout/290104 200 24 ms
+2026-01-10T02:53:00Z orders INFO order 542049 saved in 10 ms
+2026-01-10T02:53:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:53:01Z api INFO request 787569 finished in 10 ms
+2026-01-10T02:53:03Z orders INFO order 486787 saved in 12 ms
+2026-01-10T02:53:04Z api INFO request 689406 finished in 55 ms
+2026-01-10T02:53:06Z orders INFO order 370535 saved in 23 ms
+2026-01-10T02:53:07Z web INFO GET /checkout/135904 200 60 ms
+2026-01-10T02:53:09Z orders INFO order 121382 saved in 31 ms
+2026-01-10T02:53:12Z orders INFO order 706369 saved in 7 ms
+2026-01-10T02:53:15Z orders INFO order 647518 saved in 6 ms
+2026-01-10T02:53:16Z api INFO request 911364 finished in 61 ms
+2026-01-10T02:53:18Z orders INFO order 541525 saved in 29 ms
+2026-01-10T02:53:21Z orders INFO order 114816 saved in 28 ms
+2026-01-10T02:53:24Z orders INFO order 791428 saved in 13 ms
+2026-01-10T02:53:27Z orders INFO order 532450 saved in 10 ms
+2026-01-10T02:53:27Z postgres LOG: checkpoint complete: wrote 107 buffers (3.0%)
+2026-01-10T02:53:28Z web INFO GET /checkout/595129 200 47 ms
+2026-01-10T02:53:30Z orders INFO order 547741 saved in 4 ms
+2026-01-10T02:53:31Z web INFO GET /checkout/801881 200 35 ms
+2026-01-10T02:53:33Z orders INFO order 192420 saved in 17 ms
+2026-01-10T02:53:34Z api INFO request 235233 finished in 40 ms
+2026-01-10T02:53:36Z orders INFO order 118640 saved in 21 ms
+2026-01-10T02:53:37Z api INFO request 354038 finished in 38 ms
+2026-01-10T02:53:39Z orders INFO order 869190 saved in 15 ms
+2026-01-10T02:53:40Z api INFO request 483646 finished in 59 ms
+2026-01-10T02:53:42Z orders INFO order 883539 saved in 13 ms
+2026-01-10T02:53:43Z api INFO request 188384 finished in 28 ms
+2026-01-10T02:53:45Z orders INFO order 759159 saved in 35 ms
+2026-01-10T02:53:48Z orders INFO order 366391 saved in 7 ms
+2026-01-10T02:53:49Z api INFO request 111954 finished in 13 ms
+2026-01-10T02:53:51Z orders INFO order 115445 saved in 9 ms
+2026-01-10T02:53:54Z orders INFO order 427674 saved in 14 ms
+2026-01-10T02:53:55Z api INFO request 975472 finished in 41 ms
+2026-01-10T02:53:57Z orders INFO order 738528 saved in 7 ms
+2026-01-10T02:53:58Z web INFO GET /checkout/702892 200 76 ms
+2026-01-10T02:54:00Z orders INFO order 592623 saved in 14 ms
+2026-01-10T02:54:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:54:01Z web INFO GET /checkout/936093 200 34 ms
+2026-01-10T02:54:03Z orders INFO order 480911 saved in 14 ms
+2026-01-10T02:54:06Z orders INFO order 538267 saved in 34 ms
+2026-01-10T02:54:09Z orders INFO order 924434 saved in 32 ms
+2026-01-10T02:54:10Z api INFO request 922738 finished in 58 ms
+2026-01-10T02:54:12Z orders INFO order 694350 saved in 25 ms
+2026-01-10T02:54:13Z web INFO GET /checkout/163583 200 62 ms
+2026-01-10T02:54:15Z orders INFO order 735251 saved in 4 ms
+2026-01-10T02:54:16Z api INFO request 730338 finished in 63 ms
+2026-01-10T02:54:18Z orders INFO order 423588 saved in 31 ms
+2026-01-10T02:54:19Z api INFO request 358066 finished in 34 ms
+2026-01-10T02:54:21Z orders INFO order 506172 saved in 28 ms
+2026-01-10T02:54:24Z orders INFO order 345737 saved in 32 ms
+2026-01-10T02:54:25Z web INFO GET /checkout/101766 200 61 ms
+2026-01-10T02:54:27Z orders INFO order 375822 saved in 21 ms
+2026-01-10T02:54:27Z postgres LOG: checkpoint complete: wrote 330 buffers (1.4%)
+2026-01-10T02:54:30Z orders INFO order 973706 saved in 13 ms
+2026-01-10T02:54:31Z api INFO request 699689 finished in 19 ms
+2026-01-10T02:54:33Z orders INFO order 387151 saved in 35 ms
+2026-01-10T02:54:34Z web INFO GET /checkout/189195 200 89 ms
+2026-01-10T02:54:36Z orders INFO order 680569 saved in 35 ms
+2026-01-10T02:54:37Z api INFO request 310166 finished in 60 ms
+2026-01-10T02:54:39Z orders INFO order 886625 saved in 18 ms
+2026-01-10T02:54:40Z web INFO GET /checkout/160356 200 70 ms
+2026-01-10T02:54:42Z orders INFO order 587926 saved in 17 ms
+2026-01-10T02:54:43Z api INFO request 714872 finished in 58 ms
+2026-01-10T02:54:45Z orders INFO order 109824 saved in 28 ms
+2026-01-10T02:54:48Z orders INFO order 191961 saved in 38 ms
+2026-01-10T02:54:49Z api INFO request 909675 finished in 14 ms
+2026-01-10T02:54:51Z orders INFO order 344178 saved in 29 ms
+2026-01-10T02:54:54Z orders INFO order 372149 saved in 37 ms
+2026-01-10T02:54:55Z web INFO GET /checkout/630756 200 45 ms
+2026-01-10T02:54:57Z orders INFO order 298339 saved in 17 ms
+2026-01-10T02:54:58Z web INFO GET /checkout/289470 200 57 ms
+2026-01-10T02:55:00Z orders INFO order 480450 saved in 26 ms
+2026-01-10T02:55:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:55:03Z orders INFO order 642341 saved in 13 ms
+2026-01-10T02:55:04Z web INFO GET /checkout/617229 200 67 ms
+2026-01-10T02:55:06Z orders INFO order 211273 saved in 27 ms
+2026-01-10T02:55:09Z orders INFO order 925593 saved in 9 ms
+2026-01-10T02:55:10Z web INFO GET /checkout/726222 200 23 ms
+2026-01-10T02:55:12Z orders INFO order 461676 saved in 21 ms
+2026-01-10T02:55:15Z orders INFO order 121569 saved in 10 ms
+2026-01-10T02:55:16Z web INFO GET /checkout/692942 200 82 ms
+2026-01-10T02:55:18Z orders INFO order 715211 saved in 17 ms
+2026-01-10T02:55:19Z web INFO GET /checkout/917040 200 55 ms
+2026-01-10T02:55:21Z orders INFO order 546640 saved in 10 ms
+2026-01-10T02:55:22Z api INFO request 904518 finished in 47 ms
+2026-01-10T02:55:24Z orders INFO order 958606 saved in 12 ms
+2026-01-10T02:55:25Z web INFO GET /checkout/139710 200 63 ms
+2026-01-10T02:55:27Z orders INFO order 310752 saved in 15 ms
+2026-01-10T02:55:27Z postgres LOG: checkpoint complete: wrote 44 buffers (1.0%)
+2026-01-10T02:55:30Z orders INFO order 684455 saved in 27 ms
+2026-01-10T02:55:31Z api INFO request 580542 finished in 41 ms
+2026-01-10T02:55:33Z orders INFO order 986681 saved in 8 ms
+2026-01-10T02:55:34Z api INFO request 770923 finished in 35 ms
+2026-01-10T02:55:36Z orders INFO order 225741 saved in 9 ms
+2026-01-10T02:55:37Z web INFO GET /checkout/691896 200 49 ms
+2026-01-10T02:55:39Z orders INFO order 771752 saved in 9 ms
+2026-01-10T02:55:40Z api INFO request 802253 finished in 42 ms
+2026-01-10T02:55:42Z orders INFO order 512214 saved in 15 ms
+2026-01-10T02:55:45Z orders INFO order 267487 saved in 27 ms
+2026-01-10T02:55:46Z api INFO request 855720 finished in 24 ms
+2026-01-10T02:55:48Z orders INFO order 280485 saved in 6 ms
+2026-01-10T02:55:49Z api INFO request 469110 finished in 13 ms
+2026-01-10T02:55:51Z orders INFO order 679689 saved in 5 ms
+2026-01-10T02:55:52Z api INFO request 149327 finished in 26 ms
+2026-01-10T02:55:54Z orders INFO order 924572 saved in 36 ms
+2026-01-10T02:55:55Z api INFO request 778100 finished in 58 ms
+2026-01-10T02:55:57Z orders INFO order 606907 saved in 7 ms
+2026-01-10T02:55:58Z web INFO GET /checkout/433114 200 20 ms
+2026-01-10T02:56:00Z orders INFO order 308615 saved in 23 ms
+2026-01-10T02:56:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:56:03Z orders INFO order 562715 saved in 10 ms
+2026-01-10T02:56:06Z orders INFO order 489743 saved in 20 ms
+2026-01-10T02:56:09Z orders INFO order 493198 saved in 34 ms
+2026-01-10T02:56:12Z orders INFO order 562825 saved in 19 ms
+2026-01-10T02:56:13Z api INFO request 810559 finished in 67 ms
+2026-01-10T02:56:15Z orders INFO order 113226 saved in 33 ms
+2026-01-10T02:56:16Z api INFO request 304581 finished in 61 ms
+2026-01-10T02:56:18Z orders INFO order 137761 saved in 14 ms
+2026-01-10T02:56:19Z api INFO request 331265 finished in 14 ms
+2026-01-10T02:56:21Z orders INFO order 748705 saved in 27 ms
+2026-01-10T02:56:22Z api INFO request 246551 finished in 59 ms
+2026-01-10T02:56:24Z orders INFO order 568970 saved in 10 ms
+2026-01-10T02:56:25Z api INFO request 503784 finished in 63 ms
+2026-01-10T02:56:27Z orders INFO order 122791 saved in 8 ms
+2026-01-10T02:56:27Z postgres LOG: checkpoint complete: wrote 203 buffers (2.3%)
+2026-01-10T02:56:30Z orders INFO order 600735 saved in 11 ms
+2026-01-10T02:56:33Z orders INFO order 249702 saved in 25 ms
+2026-01-10T02:56:34Z web INFO GET /checkout/159481 200 43 ms
+2026-01-10T02:56:36Z orders INFO order 848394 saved in 32 ms
+2026-01-10T02:56:39Z orders INFO order 251740 saved in 32 ms
+2026-01-10T02:56:40Z api INFO request 379337 finished in 36 ms
+2026-01-10T02:56:42Z orders INFO order 531784 saved in 19 ms
+2026-01-10T02:56:43Z web INFO GET /checkout/384276 200 57 ms
+2026-01-10T02:56:45Z orders INFO order 450757 saved in 14 ms
+2026-01-10T02:56:46Z web INFO GET /checkout/214544 200 60 ms
+2026-01-10T02:56:48Z orders INFO order 578344 saved in 34 ms
+2026-01-10T02:56:49Z web INFO GET /checkout/638399 200 27 ms
+2026-01-10T02:56:51Z orders INFO order 761652 saved in 17 ms
+2026-01-10T02:56:54Z orders INFO order 975856 saved in 22 ms
+2026-01-10T02:56:55Z web INFO GET /checkout/891518 200 45 ms
+2026-01-10T02:56:57Z orders INFO order 481975 saved in 31 ms
+2026-01-10T02:56:58Z api INFO request 350268 finished in 69 ms
+2026-01-10T02:57:00Z orders INFO order 349716 saved in 10 ms
+2026-01-10T02:57:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:57:03Z orders INFO order 535825 saved in 14 ms
+2026-01-10T02:57:04Z web INFO GET /checkout/861762 200 57 ms
+2026-01-10T02:57:06Z orders INFO order 251363 saved in 5 ms
+2026-01-10T02:57:09Z orders INFO order 632458 saved in 25 ms
+2026-01-10T02:57:12Z orders INFO order 564527 saved in 4 ms
+2026-01-10T02:57:13Z api INFO request 652166 finished in 28 ms
+2026-01-10T02:57:15Z orders INFO order 294847 saved in 27 ms
+2026-01-10T02:57:18Z orders INFO order 528805 saved in 17 ms
+2026-01-10T02:57:19Z web INFO GET /checkout/289463 200 37 ms
+2026-01-10T02:57:21Z orders INFO order 984339 saved in 15 ms
+2026-01-10T02:57:24Z orders INFO order 341613 saved in 15 ms
+2026-01-10T02:57:25Z web INFO GET /checkout/183117 200 31 ms
+2026-01-10T02:57:27Z orders INFO order 738116 saved in 35 ms
+2026-01-10T02:57:27Z postgres LOG: checkpoint complete: wrote 100 buffers (3.3%)
+2026-01-10T02:57:28Z api INFO request 283834 finished in 23 ms
+2026-01-10T02:57:30Z orders INFO order 711249 saved in 23 ms
+2026-01-10T02:57:30Z billing WARN retry 1 for invoice 527947
+2026-01-10T02:57:31Z web INFO GET /checkout/168886 200 86 ms
+2026-01-10T02:57:33Z orders INFO order 981923 saved in 7 ms
+2026-01-10T02:57:36Z orders INFO order 464528 saved in 25 ms
+2026-01-10T02:57:37Z web INFO GET /checkout/770229 200 83 ms
+2026-01-10T02:57:39Z orders INFO order 194717 saved in 4 ms
+2026-01-10T02:57:42Z orders INFO order 900043 saved in 34 ms
+2026-01-10T02:57:43Z web INFO GET /checkout/797808 200 54 ms
+2026-01-10T02:57:45Z orders INFO order 360403 saved in 15 ms
+2026-01-10T02:57:48Z orders INFO order 484933 saved in 6 ms
+2026-01-10T02:57:49Z web INFO GET /checkout/489195 200 20 ms
+2026-01-10T02:57:51Z orders INFO order 473457 saved in 37 ms
+2026-01-10T02:57:52Z api INFO request 640672 finished in 14 ms
+2026-01-10T02:57:54Z orders INFO order 226638 saved in 26 ms
+2026-01-10T02:57:55Z api INFO request 956199 finished in 63 ms
+2026-01-10T02:57:57Z orders INFO order 436570 saved in 28 ms
+2026-01-10T02:58:00Z orders INFO order 164181 saved in 22 ms
+2026-01-10T02:58:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:58:01Z api INFO request 866452 finished in 41 ms
+2026-01-10T02:58:03Z orders INFO order 568125 saved in 36 ms
+2026-01-10T02:58:04Z web INFO GET /checkout/943581 200 88 ms
+2026-01-10T02:58:06Z orders INFO order 240898 saved in 5 ms
+2026-01-10T02:58:07Z web INFO GET /checkout/192889 200 48 ms
+2026-01-10T02:58:09Z orders INFO order 749151 saved in 15 ms
+2026-01-10T02:58:10Z web INFO GET /checkout/427064 200 52 ms
+2026-01-10T02:58:12Z orders INFO order 682337 saved in 5 ms
+2026-01-10T02:58:13Z web INFO GET /checkout/832920 200 44 ms
+2026-01-10T02:58:15Z orders INFO order 374118 saved in 5 ms
+2026-01-10T02:58:16Z api INFO request 767772 finished in 46 ms
+2026-01-10T02:58:18Z orders INFO order 586476 saved in 37 ms
+2026-01-10T02:58:19Z web INFO GET /checkout/565790 200 33 ms
+2026-01-10T02:58:21Z orders INFO order 467735 saved in 10 ms
+2026-01-10T02:58:22Z api INFO request 147364 finished in 27 ms
+2026-01-10T02:58:24Z orders INFO order 229026 saved in 33 ms
+2026-01-10T02:58:27Z orders INFO order 625080 saved in 21 ms
+2026-01-10T02:58:27Z postgres LOG: checkpoint complete: wrote 100 buffers (3.9%)
+2026-01-10T02:58:28Z web INFO GET /checkout/227447 200 71 ms
+2026-01-10T02:58:30Z orders INFO order 338480 saved in 18 ms
+2026-01-10T02:58:31Z web INFO GET /checkout/700667 200 79 ms
+2026-01-10T02:58:33Z orders INFO order 882844 saved in 29 ms
+2026-01-10T02:58:34Z web INFO GET /checkout/966138 200 22 ms
+2026-01-10T02:58:36Z orders INFO order 765836 saved in 28 ms
+2026-01-10T02:58:39Z orders INFO order 726042 saved in 37 ms
+2026-01-10T02:58:40Z web INFO GET /checkout/154490 200 66 ms
+2026-01-10T02:58:42Z orders INFO order 454993 saved in 29 ms
+2026-01-10T02:58:43Z web INFO GET /checkout/451359 200 75 ms
+2026-01-10T02:58:45Z orders INFO order 983977 saved in 24 ms
+2026-01-10T02:58:46Z api INFO request 988805 finished in 45 ms
+2026-01-10T02:58:48Z orders INFO order 156154 saved in 24 ms
+2026-01-10T02:58:51Z orders INFO order 813203 saved in 26 ms
+2026-01-10T02:58:52Z web INFO GET /checkout/542641 200 21 ms
+2026-01-10T02:58:54Z orders INFO order 482134 saved in 10 ms
+2026-01-10T02:58:57Z orders INFO order 172628 saved in 24 ms
+2026-01-10T02:59:00Z orders INFO order 629294 saved in 5 ms
+2026-01-10T02:59:00Z postgres LOG: checkpoint starting: time
+2026-01-10T02:59:01Z web INFO GET /checkout/541165 200 70 ms
+2026-01-10T02:59:03Z orders INFO order 914302 saved in 33 ms
+2026-01-10T02:59:06Z orders INFO order 948579 saved in 6 ms
+2026-01-10T02:59:07Z web INFO GET /checkout/772739 200 54 ms
+2026-01-10T02:59:09Z orders INFO order 811394 saved in 21 ms
+2026-01-10T02:59:12Z orders INFO order 945498 saved in 6 ms
+2026-01-10T02:59:15Z orders INFO order 362753 saved in 11 ms
+2026-01-10T02:59:18Z orders INFO order 554758 saved in 19 ms
+2026-01-10T02:59:19Z api INFO request 401489 finished in 17 ms
+2026-01-10T02:59:21Z orders INFO order 420247 saved in 26 ms
+2026-01-10T02:59:24Z orders INFO order 226228 saved in 7 ms
+2026-01-10T02:59:27Z orders INFO order 638736 saved in 21 ms
+2026-01-10T02:59:27Z postgres LOG: checkpoint complete: wrote 105 buffers (2.1%)
+2026-01-10T02:59:28Z web INFO GET /checkout/718920 200 88 ms
+2026-01-10T02:59:30Z orders INFO order 636485 saved in 12 ms
+2026-01-10T02:59:31Z api INFO request 526292 finished in 46 ms
+2026-01-10T02:59:33Z orders INFO order 402311 saved in 21 ms
+2026-01-10T02:59:34Z web INFO GET /checkout/192114 200 89 ms
+2026-01-10T02:59:36Z orders INFO order 401116 saved in 33 ms
+2026-01-10T02:59:39Z orders INFO order 697876 saved in 18 ms
+2026-01-10T02:59:42Z orders INFO order 310964 saved in 27 ms
+2026-01-10T02:59:45Z orders INFO order 674650 saved in 23 ms
+2026-01-10T02:59:48Z orders INFO order 591746 saved in 23 ms
+2026-01-10T02:59:49Z web INFO GET /checkout/449874 200 48 ms
+2026-01-10T02:59:51Z orders INFO order 297975 saved in 36 ms
+2026-01-10T02:59:54Z orders INFO order 714133 saved in 29 ms
+2026-01-10T02:59:55Z web INFO GET /checkout/469783 200 40 ms
+2026-01-10T02:59:57Z orders INFO order 350128 saved in 24 ms
+2026-01-10T03:00:00Z orders INFO order 615277 saved in 21 ms
+2026-01-10T03:00:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:00:00Z postgres LOG: temporary file: path "base/pgsql_tmp/pgsql_tmp8127.0", size 268435456
+2026-01-10T03:00:01Z web INFO GET /checkout/326640 200 57 ms
+2026-01-10T03:00:03Z orders INFO order 159671 saved in 5 ms
+2026-01-10T03:00:04Z web INFO GET /checkout/170043 200 64 ms
+2026-01-10T03:00:06Z orders INFO order 561358 saved in 7 ms
+2026-01-10T03:00:09Z orders INFO order 974858 saved in 32 ms
+2026-01-10T03:00:12Z postgres LOG: server process (PID 8127) was terminated by signal 9: Killed
+2026-01-10T03:00:12Z postgres DETAIL: Failed process was running: SELECT customer_id, sum(total) FROM orders GROUP BY customer_id
+2026-01-10T03:00:12Z postgres LOG: terminating any other active server processes
+2026-01-10T03:00:13Z api ERROR request 646233 failed: orders did not answer
+2026-01-10T03:00:13Z postgres LOG: all server processes terminated; reinitializing
+2026-01-10T03:00:13Z postgres LOG: database system was interrupted; last known up at 2026-01-10 02:59:27 UTC
+2026-01-10T03:00:14Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:14Z orders ERROR order 612741 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:16Z web ERROR GET /checkout/810577 504 upstream timed out after 30000 ms
+2026-01-10T03:00:16Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:17Z orders ERROR order 145617 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:18Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:19Z api ERROR request 262027 failed: orders did not answer
+2026-01-10T03:00:20Z orders ERROR order 956209 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:20Z billing ERROR invoice 565661 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:21Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:23Z orders ERROR order 733124 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:23Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:26Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:26Z orders ERROR order 470611 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:27Z postgres LOG: checkpoint complete: wrote 345 buffers (3.4%)
+2026-01-10T03:00:27Z billing ERROR invoice 114471 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:28Z web ERROR GET /checkout/312328 504 upstream timed out after 30000 ms
+2026-01-10T03:00:28Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:29Z orders ERROR order 204485 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:30Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:31Z api ERROR request 642919 failed: orders did not answer
+2026-01-10T03:00:32Z orders ERROR order 473020 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:33Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:34Z web ERROR GET /checkout/997856 504 upstream timed out after 30000 ms
+2026-01-10T03:00:34Z billing ERROR invoice 125960 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:35Z orders ERROR order 675493 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:35Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:37Z api ERROR request 896597 failed: orders did not answer
+2026-01-10T03:00:38Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:38Z orders ERROR order 443264 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:40Z api ERROR request 381734 failed: orders did not answer
+2026-01-10T03:00:40Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:41Z orders ERROR order 942028 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:41Z billing ERROR invoice 458998 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:42Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:43Z api ERROR request 842970 failed: orders did not answer
+2026-01-10T03:00:44Z orders ERROR order 732345 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:45Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:47Z orders ERROR order 218456 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:47Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:48Z billing ERROR invoice 258265 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:49Z api ERROR request 533097 failed: orders did not answer
+2026-01-10T03:00:50Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:50Z orders ERROR order 135805 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:52Z api ERROR request 104533 failed: orders did not answer
+2026-01-10T03:00:52Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:53Z orders ERROR order 808017 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:54Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:55Z billing ERROR invoice 610835 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:56Z orders ERROR order 354226 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:57Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:00:59Z orders ERROR order 366969 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:00:59Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:01:01Z web ERROR GET /checkout/516802 504 upstream timed out after 30000 ms
+2026-01-10T03:01:02Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:02Z orders ERROR order 471567 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:02Z billing ERROR invoice 626149 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:04Z api ERROR request 699742 failed: orders did not answer
+2026-01-10T03:01:04Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:05Z orders ERROR order 302530 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:06Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:07Z web ERROR GET /checkout/991233 504 upstream timed out after 30000 ms
+2026-01-10T03:01:08Z orders ERROR order 827636 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:09Z billing ERROR invoice 607478 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:09Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:10Z api ERROR request 751584 failed: orders did not answer
+2026-01-10T03:01:11Z orders ERROR order 568470 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:11Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:14Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:14Z orders ERROR order 122317 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:16Z billing ERROR invoice 133177 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:16Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:17Z orders ERROR order 978876 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:18Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:20Z orders ERROR order 709613 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:21Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:23Z orders ERROR order 561245 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:23Z billing ERROR invoice 939337 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:23Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:25Z api ERROR request 407147 failed: orders did not answer
+2026-01-10T03:01:26Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:26Z orders ERROR order 219093 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:27Z postgres LOG: checkpoint complete: wrote 299 buffers (3.9%)
+2026-01-10T03:01:28Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:29Z orders ERROR order 929610 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:30Z billing ERROR invoice 977823 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:30Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:32Z orders ERROR order 121974 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:33Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:34Z web ERROR GET /checkout/925311 504 upstream timed out after 30000 ms
+2026-01-10T03:01:35Z orders ERROR order 611755 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:35Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:37Z api ERROR request 623815 failed: orders did not answer
+2026-01-10T03:01:37Z billing ERROR invoice 137181 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:38Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:38Z orders ERROR order 215780 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:40Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:41Z orders ERROR order 177337 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:42Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:43Z web ERROR GET /checkout/662953 504 upstream timed out after 30000 ms
+2026-01-10T03:01:44Z orders ERROR order 939587 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:44Z billing ERROR invoice 178227 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:45Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:46Z web ERROR GET /checkout/252033 504 upstream timed out after 30000 ms
+2026-01-10T03:01:47Z orders ERROR order 370974 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:47Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:50Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:50Z orders ERROR order 294268 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:51Z billing ERROR invoice 291139 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:52Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:53Z orders ERROR order 257543 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:54Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:55Z web ERROR GET /checkout/961549 504 upstream timed out after 30000 ms
+2026-01-10T03:01:56Z orders ERROR order 681169 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:57Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:01:58Z api ERROR request 439599 failed: orders did not answer
+2026-01-10T03:01:58Z billing ERROR invoice 750558 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:59Z orders ERROR order 404123 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:01:59Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:02:01Z api ERROR request 737623 failed: orders did not answer
+2026-01-10T03:02:02Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:02Z orders ERROR order 820542 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:04Z api ERROR request 441645 failed: orders did not answer
+2026-01-10T03:02:04Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:05Z orders ERROR order 802090 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:05Z billing ERROR invoice 958047 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:06Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:07Z web ERROR GET /checkout/547162 504 upstream timed out after 30000 ms
+2026-01-10T03:02:08Z orders ERROR order 499319 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:09Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:10Z api ERROR request 111211 failed: orders did not answer
+2026-01-10T03:02:11Z orders ERROR order 976826 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:11Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:12Z billing ERROR invoice 776002 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:13Z web ERROR GET /checkout/369010 504 upstream timed out after 30000 ms
+2026-01-10T03:02:14Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:14Z orders ERROR order 251248 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:16Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:17Z orders ERROR order 716893 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:18Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:19Z billing ERROR invoice 812520 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:20Z orders ERROR order 362419 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:21Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:22Z api ERROR request 911054 failed: orders did not answer
+2026-01-10T03:02:23Z orders ERROR order 664588 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:23Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:25Z web ERROR GET /checkout/750108 504 upstream timed out after 30000 ms
+2026-01-10T03:02:26Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:26Z orders ERROR order 823013 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:26Z billing ERROR invoice 729109 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:27Z postgres LOG: checkpoint complete: wrote 294 buffers (3.6%)
+2026-01-10T03:02:28Z api ERROR request 642583 failed: orders did not answer
+2026-01-10T03:02:28Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:29Z orders ERROR order 898431 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:30Z billing WARN retry 1 for invoice 475088
+2026-01-10T03:02:30Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:32Z orders ERROR order 947448 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:33Z billing ERROR invoice 511633 not created: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:33Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:34Z web ERROR GET /checkout/809074 504 upstream timed out after 30000 ms
+2026-01-10T03:02:35Z orders ERROR order 381767 not saved: connection to server at "10.0.3.14", port 5432 failed
+2026-01-10T03:02:35Z postgres FATAL: the database system is in recovery mode
+2026-01-10T03:02:40Z api ERROR request 809337 failed: orders did not answer
+2026-01-10T03:02:40Z postgres LOG: database system is ready to accept connections
+2026-01-10T03:02:42Z orders INFO order 171585 saved in 37 ms
+2026-01-10T03:02:43Z web INFO GET /checkout/529411 200 67 ms
+2026-01-10T03:02:45Z orders INFO order 625240 saved in 29 ms
+2026-01-10T03:02:48Z orders INFO order 701940 saved in 13 ms
+2026-01-10T03:02:49Z api INFO request 541686 finished in 41 ms
+2026-01-10T03:02:51Z orders INFO order 521150 saved in 32 ms
+2026-01-10T03:02:52Z api INFO request 715936 finished in 31 ms
+2026-01-10T03:02:54Z orders INFO order 825172 saved in 37 ms
+2026-01-10T03:02:55Z api INFO request 196723 finished in 20 ms
+2026-01-10T03:02:57Z orders INFO order 480336 saved in 24 ms
+2026-01-10T03:03:00Z orders INFO order 178734 saved in 23 ms
+2026-01-10T03:03:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:03:03Z orders INFO order 215879 saved in 22 ms
+2026-01-10T03:03:06Z orders INFO order 960413 saved in 36 ms
+2026-01-10T03:03:07Z api INFO request 541332 finished in 50 ms
+2026-01-10T03:03:09Z orders INFO order 263996 saved in 37 ms
+2026-01-10T03:03:10Z web INFO GET /checkout/636457 200 46 ms
+2026-01-10T03:03:12Z orders INFO order 629412 saved in 16 ms
+2026-01-10T03:03:15Z orders INFO order 163092 saved in 10 ms
+2026-01-10T03:03:18Z orders INFO order 761985 saved in 6 ms
+2026-01-10T03:03:21Z orders INFO order 111255 saved in 4 ms
+2026-01-10T03:03:22Z web INFO GET /checkout/824249 200 90 ms
+2026-01-10T03:03:24Z orders INFO order 104103 saved in 23 ms
+2026-01-10T03:03:27Z orders INFO order 203281 saved in 4 ms
+2026-01-10T03:03:27Z postgres LOG: checkpoint complete: wrote 130 buffers (1.7%)
+2026-01-10T03:03:30Z orders INFO order 906319 saved in 21 ms
+2026-01-10T03:03:31Z api INFO request 657306 finished in 42 ms
+2026-01-10T03:03:33Z orders INFO order 250698 saved in 16 ms
+2026-01-10T03:03:36Z orders INFO order 227403 saved in 13 ms
+2026-01-10T03:03:37Z web INFO GET /checkout/896389 200 85 ms
+2026-01-10T03:03:39Z orders INFO order 211826 saved in 5 ms
+2026-01-10T03:03:40Z web INFO GET /checkout/278819 200 86 ms
+2026-01-10T03:03:42Z orders INFO order 614249 saved in 33 ms
+2026-01-10T03:03:45Z orders INFO order 945781 saved in 7 ms
+2026-01-10T03:03:48Z orders INFO order 817818 saved in 24 ms
+2026-01-10T03:03:49Z web INFO GET /checkout/349836 200 65 ms
+2026-01-10T03:03:51Z orders INFO order 388827 saved in 14 ms
+2026-01-10T03:03:52Z web INFO GET /checkout/759237 200 32 ms
+2026-01-10T03:03:54Z orders INFO order 710542 saved in 8 ms
+2026-01-10T03:03:55Z web INFO GET /checkout/571689 200 69 ms
+2026-01-10T03:03:57Z orders INFO order 120497 saved in 7 ms
+2026-01-10T03:03:58Z web INFO GET /checkout/515228 200 25 ms
+2026-01-10T03:04:00Z orders INFO order 560997 saved in 7 ms
+2026-01-10T03:04:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:04:03Z orders INFO order 361440 saved in 18 ms
+2026-01-10T03:04:04Z web INFO GET /checkout/715511 200 42 ms
+2026-01-10T03:04:06Z orders INFO order 430084 saved in 4 ms
+2026-01-10T03:04:07Z api INFO request 955531 finished in 39 ms
+2026-01-10T03:04:09Z orders INFO order 418427 saved in 30 ms
+2026-01-10T03:04:12Z orders INFO order 619623 saved in 8 ms
+2026-01-10T03:04:13Z web INFO GET /checkout/508730 200 48 ms
+2026-01-10T03:04:15Z orders INFO order 533580 saved in 23 ms
+2026-01-10T03:04:18Z orders INFO order 846349 saved in 35 ms
+2026-01-10T03:04:19Z web INFO GET /checkout/355213 200 31 ms
+2026-01-10T03:04:21Z orders INFO order 281893 saved in 14 ms
+2026-01-10T03:04:24Z orders INFO order 295614 saved in 4 ms
+2026-01-10T03:04:25Z api INFO request 404821 finished in 35 ms
+2026-01-10T03:04:27Z orders INFO order 688811 saved in 27 ms
+2026-01-10T03:04:27Z postgres LOG: checkpoint complete: wrote 201 buffers (2.1%)
+2026-01-10T03:04:28Z web INFO GET /checkout/659677 200 69 ms
+2026-01-10T03:04:30Z orders INFO order 229278 saved in 31 ms
+2026-01-10T03:04:31Z api INFO request 468309 finished in 45 ms
+2026-01-10T03:04:33Z orders INFO order 356834 saved in 28 ms
+2026-01-10T03:04:34Z web INFO GET /checkout/397362 200 64 ms
+2026-01-10T03:04:36Z orders INFO order 348695 saved in 31 ms
+2026-01-10T03:04:37Z web INFO GET /checkout/796542 200 23 ms
+2026-01-10T03:04:39Z orders INFO order 458005 saved in 13 ms
+2026-01-10T03:04:40Z web INFO GET /checkout/236173 200 31 ms
+2026-01-10T03:04:42Z orders INFO order 305831 saved in 21 ms
+2026-01-10T03:04:45Z orders INFO order 925713 saved in 12 ms
+2026-01-10T03:04:48Z orders INFO order 589740 saved in 19 ms
+2026-01-10T03:04:49Z web INFO GET /checkout/470062 200 47 ms
+2026-01-10T03:04:51Z orders INFO order 857560 saved in 29 ms
+2026-01-10T03:04:54Z orders INFO order 708952 saved in 17 ms
+2026-01-10T03:04:55Z web INFO GET /checkout/599073 200 84 ms
+2026-01-10T03:04:57Z orders INFO order 314376 saved in 18 ms
+2026-01-10T03:04:58Z api INFO request 808105 finished in 18 ms
+2026-01-10T03:05:00Z orders INFO order 840790 saved in 20 ms
+2026-01-10T03:05:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:05:03Z orders INFO order 561737 saved in 27 ms
+2026-01-10T03:05:06Z orders INFO order 523782 saved in 36 ms
+2026-01-10T03:05:07Z web INFO GET /checkout/887147 200 35 ms
+2026-01-10T03:05:09Z orders INFO order 810782 saved in 36 ms
+2026-01-10T03:05:10Z web INFO GET /checkout/993237 200 54 ms
+2026-01-10T03:05:12Z orders INFO order 871687 saved in 28 ms
+2026-01-10T03:05:13Z web INFO GET /checkout/853116 200 38 ms
+2026-01-10T03:05:15Z orders INFO order 425885 saved in 4 ms
+2026-01-10T03:05:18Z orders INFO order 190216 saved in 15 ms
+2026-01-10T03:05:19Z api INFO request 342813 finished in 30 ms
+2026-01-10T03:05:21Z orders INFO order 297461 saved in 10 ms
+2026-01-10T03:05:22Z web INFO GET /checkout/479041 200 84 ms
+2026-01-10T03:05:24Z orders INFO order 895296 saved in 23 ms
+2026-01-10T03:05:25Z web INFO GET /checkout/853631 200 59 ms
+2026-01-10T03:05:27Z orders INFO order 192211 saved in 18 ms
+2026-01-10T03:05:27Z postgres LOG: checkpoint complete: wrote 174 buffers (2.6%)
+2026-01-10T03:05:28Z web INFO GET /checkout/956509 200 71 ms
+2026-01-10T03:05:30Z orders INFO order 985379 saved in 33 ms
+2026-01-10T03:05:31Z api INFO request 759156 finished in 65 ms
+2026-01-10T03:05:33Z orders INFO order 238588 saved in 21 ms
+2026-01-10T03:05:34Z web INFO GET /checkout/484388 200 64 ms
+2026-01-10T03:05:36Z orders INFO order 532611 saved in 5 ms
+2026-01-10T03:05:39Z orders INFO order 833215 saved in 33 ms
+2026-01-10T03:05:40Z web INFO GET /checkout/987844 200 71 ms
+2026-01-10T03:05:42Z orders INFO order 469217 saved in 10 ms
+2026-01-10T03:05:43Z web INFO GET /checkout/220829 200 54 ms
+2026-01-10T03:05:45Z orders INFO order 738495 saved in 18 ms
+2026-01-10T03:05:46Z api INFO request 142416 finished in 35 ms
+2026-01-10T03:05:48Z orders INFO order 141941 saved in 14 ms
+2026-01-10T03:05:51Z orders INFO order 893729 saved in 23 ms
+2026-01-10T03:05:52Z web INFO GET /checkout/874188 200 25 ms
+2026-01-10T03:05:54Z orders INFO order 679175 saved in 23 ms
+2026-01-10T03:05:57Z orders INFO order 288399 saved in 18 ms
+2026-01-10T03:06:00Z orders INFO order 851445 saved in 37 ms
+2026-01-10T03:06:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:06:01Z web INFO GET /checkout/556059 200 64 ms
+2026-01-10T03:06:03Z orders INFO order 101018 saved in 11 ms
+2026-01-10T03:06:04Z api INFO request 914191 finished in 51 ms
+2026-01-10T03:06:06Z orders INFO order 400244 saved in 6 ms
+2026-01-10T03:06:07Z api INFO request 713546 finished in 48 ms
+2026-01-10T03:06:09Z orders INFO order 829813 saved in 7 ms
+2026-01-10T03:06:10Z api INFO request 814152 finished in 17 ms
+2026-01-10T03:06:12Z orders INFO order 138934 saved in 24 ms
+2026-01-10T03:06:13Z web INFO GET /checkout/462454 200 31 ms
+2026-01-10T03:06:15Z orders INFO order 537503 saved in 29 ms
+2026-01-10T03:06:16Z api INFO request 745222 finished in 63 ms
+2026-01-10T03:06:18Z orders INFO order 331526 saved in 21 ms
+2026-01-10T03:06:21Z orders INFO order 465991 saved in 31 ms
+2026-01-10T03:06:24Z orders INFO order 456829 saved in 36 ms
+2026-01-10T03:06:25Z api INFO request 970306 finished in 63 ms
+2026-01-10T03:06:27Z orders INFO order 758611 saved in 32 ms
+2026-01-10T03:06:27Z postgres LOG: checkpoint complete: wrote 376 buffers (3.3%)
+2026-01-10T03:06:30Z orders INFO order 549157 saved in 36 ms
+2026-01-10T03:06:31Z api INFO request 916055 finished in 18 ms
+2026-01-10T03:06:33Z orders INFO order 613288 saved in 16 ms
+2026-01-10T03:06:34Z web INFO GET /checkout/836876 200 53 ms
+2026-01-10T03:06:36Z orders INFO order 283008 saved in 38 ms
+2026-01-10T03:06:37Z web INFO GET /checkout/918791 200 50 ms
+2026-01-10T03:06:39Z orders INFO order 670353 saved in 20 ms
+2026-01-10T03:06:40Z web INFO GET /checkout/162267 200 41 ms
+2026-01-10T03:06:42Z orders INFO order 475207 saved in 26 ms
+2026-01-10T03:06:45Z orders INFO order 311194 saved in 23 ms
+2026-01-10T03:06:46Z web INFO GET /checkout/819566 200 82 ms
+2026-01-10T03:06:48Z orders INFO order 802896 saved in 34 ms
+2026-01-10T03:06:49Z web INFO GET /checkout/353452 200 20 ms
+2026-01-10T03:06:51Z orders INFO order 640416 saved in 32 ms
+2026-01-10T03:06:52Z web INFO GET /checkout/772042 200 64 ms
+2026-01-10T03:06:54Z orders INFO order 831958 saved in 23 ms
+2026-01-10T03:06:55Z web INFO GET /checkout/842093 200 38 ms
+2026-01-10T03:06:57Z orders INFO order 716094 saved in 19 ms
+2026-01-10T03:06:58Z web INFO GET /checkout/955001 200 35 ms
+2026-01-10T03:07:00Z orders INFO order 674892 saved in 31 ms
+2026-01-10T03:07:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:07:01Z api INFO request 277430 finished in 53 ms
+2026-01-10T03:07:03Z orders INFO order 798909 saved in 13 ms
+2026-01-10T03:07:06Z orders INFO order 583581 saved in 29 ms
+2026-01-10T03:07:07Z api INFO request 220039 finished in 54 ms
+2026-01-10T03:07:09Z orders INFO order 403395 saved in 4 ms
+2026-01-10T03:07:12Z orders INFO order 316460 saved in 6 ms
+2026-01-10T03:07:13Z web INFO GET /checkout/394527 200 58 ms
+2026-01-10T03:07:15Z orders INFO order 306688 saved in 11 ms
+2026-01-10T03:07:16Z api INFO request 569781 finished in 17 ms
+2026-01-10T03:07:18Z orders INFO order 269155 saved in 24 ms
+2026-01-10T03:07:21Z orders INFO order 696834 saved in 27 ms
+2026-01-10T03:07:22Z web INFO GET /checkout/684614 200 29 ms
+2026-01-10T03:07:24Z orders INFO order 147794 saved in 4 ms
+2026-01-10T03:07:27Z orders INFO order 886899 saved in 35 ms
+2026-01-10T03:07:27Z postgres LOG: checkpoint complete: wrote 318 buffers (2.1%)
+2026-01-10T03:07:28Z web INFO GET /checkout/851977 200 62 ms
+2026-01-10T03:07:30Z orders INFO order 776444 saved in 35 ms
+2026-01-10T03:07:30Z billing WARN retry 1 for invoice 921953
+2026-01-10T03:07:31Z api INFO request 612065 finished in 22 ms
+2026-01-10T03:07:33Z orders INFO order 669452 saved in 24 ms
+2026-01-10T03:07:34Z web INFO GET /checkout/195386 200 56 ms
+2026-01-10T03:07:36Z orders INFO order 758237 saved in 20 ms
+2026-01-10T03:07:39Z orders INFO order 181940 saved in 12 ms
+2026-01-10T03:07:40Z api INFO request 126521 finished in 59 ms
+2026-01-10T03:07:42Z orders INFO order 514473 saved in 13 ms
+2026-01-10T03:07:43Z web INFO GET /checkout/294756 200 87 ms
+2026-01-10T03:07:45Z orders INFO order 986806 saved in 14 ms
+2026-01-10T03:07:46Z web INFO GET /checkout/853772 200 59 ms
+2026-01-10T03:07:48Z orders INFO order 878382 saved in 24 ms
+2026-01-10T03:07:51Z orders INFO order 778748 saved in 26 ms
+2026-01-10T03:07:52Z web INFO GET /checkout/486427 200 37 ms
+2026-01-10T03:07:54Z orders INFO order 677906 saved in 27 ms
+2026-01-10T03:07:55Z api INFO request 365866 finished in 25 ms
+2026-01-10T03:07:57Z orders INFO order 160525 saved in 6 ms
+2026-01-10T03:07:58Z web INFO GET /checkout/941780 200 71 ms
+2026-01-10T03:08:00Z orders INFO order 153002 saved in 17 ms
+2026-01-10T03:08:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:08:03Z orders INFO order 623795 saved in 14 ms
+2026-01-10T03:08:04Z api INFO request 731898 finished in 47 ms
+2026-01-10T03:08:06Z orders INFO order 756926 saved in 9 ms
+2026-01-10T03:08:07Z web INFO GET /checkout/338550 200 40 ms
+2026-01-10T03:08:09Z orders INFO order 245018 saved in 32 ms
+2026-01-10T03:08:12Z orders INFO order 520883 saved in 9 ms
+2026-01-10T03:08:13Z api INFO request 991991 finished in 38 ms
+2026-01-10T03:08:15Z orders INFO order 602688 saved in 16 ms
+2026-01-10T03:08:16Z web INFO GET /checkout/490583 200 20 ms
+2026-01-10T03:08:18Z orders INFO order 133576 saved in 36 ms
+2026-01-10T03:08:21Z orders INFO order 397016 saved in 8 ms
+2026-01-10T03:08:24Z orders INFO order 639620 saved in 30 ms
+2026-01-10T03:08:25Z api INFO request 165764 finished in 38 ms
+2026-01-10T03:08:27Z orders INFO order 109225 saved in 15 ms
+2026-01-10T03:08:27Z postgres LOG: checkpoint complete: wrote 181 buffers (1.7%)
+2026-01-10T03:08:28Z api INFO request 272453 finished in 34 ms
+2026-01-10T03:08:30Z orders INFO order 943226 saved in 26 ms
+2026-01-10T03:08:33Z orders INFO order 591612 saved in 9 ms
+2026-01-10T03:08:36Z orders INFO order 641883 saved in 33 ms
+2026-01-10T03:08:39Z orders INFO order 660668 saved in 13 ms
+2026-01-10T03:08:40Z api INFO request 738661 finished in 49 ms
+2026-01-10T03:08:42Z orders INFO order 185394 saved in 7 ms
+2026-01-10T03:08:43Z api INFO request 447646 finished in 48 ms
+2026-01-10T03:08:45Z orders INFO order 790420 saved in 23 ms
+2026-01-10T03:08:48Z orders INFO order 541599 saved in 27 ms
+2026-01-10T03:08:51Z orders INFO order 778803 saved in 12 ms
+2026-01-10T03:08:52Z web INFO GET /checkout/460090 200 87 ms
+2026-01-10T03:08:54Z orders INFO order 764531 saved in 5 ms
+2026-01-10T03:08:55Z api INFO request 333290 finished in 53 ms
+2026-01-10T03:08:57Z orders INFO order 875648 saved in 32 ms
+2026-01-10T03:09:00Z orders INFO order 254054 saved in 27 ms
+2026-01-10T03:09:00Z postgres LOG: checkpoint starting: time
+2026-01-10T03:09:03Z orders INFO order 536602 saved in 27 ms
+2026-01-10T03:09:06Z orders INFO order 692251 saved in 32 ms
+2026-01-10T03:09:09Z orders INFO order 219803 saved in 18 ms
+2026-01-10T03:09:10Z web INFO GET /checkout/312672 200 90 ms
+2026-01-10T03:09:12Z orders INFO order 886270 saved in 11 ms
+2026-01-10T03:09:13Z web INFO GET /checkout/977994 200 52 ms
+2026-01-10T03:09:15Z orders INFO order 781232 saved in 10 ms
+2026-01-10T03:09:16Z web INFO GET /checkout/802796 200 52 ms
+2026-01-10T03:09:18Z orders INFO order 843543 saved in 35 ms
+2026-01-10T03:09:19Z web INFO GET /checkout/580410 200 48 ms
+2026-01-10T03:09:21Z orders INFO order 667517 saved in 11 ms
+2026-01-10T03:09:22Z api INFO request 717040 finished in 46 ms
+2026-01-10T03:09:24Z orders INFO order 184125 saved in 30 ms
+2026-01-10T03:09:27Z orders INFO order 939211 saved in 32 ms
+2026-01-10T03:09:27Z postgres LOG: checkpoint complete: wrote 289 buffers (3.1%)
+2026-01-10T03:09:28Z web INFO GET /checkout/627570 200 90 ms
+2026-01-10T03:09:30Z orders INFO order 757032 saved in 36 ms
+2026-01-10T03:09:31Z web INFO GET /checkout/970539 200 70 ms
+2026-01-10T03:09:33Z orders INFO order 670739 saved in 14 ms
+2026-01-10T03:09:34Z api INFO request 300954 finished in 46 ms
+2026-01-10T03:09:36Z orders INFO order 598187 saved in 9 ms
+2026-01-10T03:09:37Z web INFO GET /checkout/913866 200 27 ms
+2026-01-10T03:09:39Z orders INFO order 523998 saved in 19 ms
+2026-01-10T03:09:40Z web INFO GET /checkout/143765 200 21 ms
+2026-01-10T03:09:42Z orders INFO order 836028 saved in 17 ms
+2026-01-10T03:09:45Z orders INFO order 226392 saved in 12 ms
+2026-01-10T03:09:48Z orders INFO order 191965 saved in 16 ms
+2026-01-10T03:09:51Z orders INFO order 863584 saved in 26 ms
+2026-01-10T03:09:52Z web INFO GET /checkout/881644 200 63 ms
+2026-01-10T03:09:54Z orders INFO order 943170 saved in 4 ms
+2026-01-10T03:09:55Z api INFO request 228683 finished in 25 ms
+2026-01-10T03:09:57Z orders INFO order 491134 saved in 36 ms
+2026-01-10T03:09:58Z api INFO request 474299 finished in 56 ms

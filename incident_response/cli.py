@@ -3,10 +3,12 @@
 import argparse
 import os
 import sys
+from importlib import resources
 from pathlib import Path
 
 from .agent import Agent, Denied
 from .evaluate import analyse, evaluate
+from .logs import alerts, findings, parse
 from .simulate import database_outage
 
 
@@ -27,6 +29,27 @@ def show_diagnosis() -> str:
             f"{label}  {position}. {cause.service:<9} {cause.score:>5.2f}  {'; '.join(cause.reasons)}"
         )
     return incident.causes[0].service
+
+
+def show_logs(file: Path | None) -> int:
+    path = file or resources.files(__package__).joinpath("data/samples/sample-outage.log")
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError as error:
+        print(f"cannot read {file}: {error.strerror}", file=sys.stderr)
+        return 1
+    lines = parse(text, Path(str(path)).stem)
+    print(f"read       {len(lines)} lines, {len(findings(lines))} patterns")
+    raised = alerts(lines)
+    for item in raised:
+        print(f"alert      {item.severity}, {item.kind} problem on {item.service}")
+        for found in item.evidence[:5]:
+            print(
+                f"           {found.first_time}  x{found.count:<4} {found.service}: {found.pattern}"
+            )
+    if not raised:
+        print("alert      none")
+    return 0
 
 
 def show_response(result: dict) -> None:
@@ -69,6 +92,9 @@ def build_parser() -> argparse.ArgumentParser:
     commands.add_parser("list", help="show every service")
     commands.add_parser("audit", help="show what happened")
     commands.add_parser("reset", help="restore the sample cluster")
+    logs = commands.add_parser("logs", help="find the alerts in a log file")
+    logs.add_argument("file", nargs="?", type=Path, help="without a file, a sample is used")
+    commands.add_parser("studio", help="open the Knowledge Studio on this machine")
     measure = commands.add_parser("evaluate", help="measure how often the diagnosis is right")
     measure.add_argument("--runs", type=int, default=300)
     return parser
@@ -79,6 +105,16 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "reset":
         default_state().unlink(missing_ok=True)
         print("sample cluster restored")
+        return 0
+    if args.command == "logs":
+        return show_logs(args.file)
+    if args.command == "studio":
+        try:
+            from .studio import serve
+        except ImportError:
+            print('install it first: pip install -e ".[studio]"', file=sys.stderr)
+            return 1
+        serve()
         return 0
     if args.command == "evaluate":
         for name, value in evaluate(args.runs).items():

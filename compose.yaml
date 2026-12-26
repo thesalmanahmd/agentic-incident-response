@@ -1,0 +1,30 @@
+# Everything runs on this machine. Only the studio is reachable, and only from here.
+services:
+  studio:
+    build: .
+    ports: ["127.0.0.1:8321:8321"]
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      LLM_URL: http://ollama:11434/v1
+      LLM_MODEL: qwen2.5:1.5b
+    volumes: ["studio:/data"]
+    depends_on:
+      qdrant: { condition: service_started }
+      model: { condition: service_completed_successfully }
+  qdrant:
+    image: qdrant/qdrant:v1.21.0
+    volumes: ["qdrant:/qdrant/storage"]
+  ollama:
+    image: ollama/ollama:0.40.26
+    volumes: ["ollama:/root/.ollama"]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 20
+  model: # downloads the small model once
+    image: ollama/ollama:0.40.26
+    environment: { OLLAMA_HOST: "http://ollama:11434" }
+    command: ["pull", "qwen2.5:1.5b"]
+    depends_on:
+      ollama: { condition: service_healthy }
+volumes: { studio: , qdrant: , ollama: }
