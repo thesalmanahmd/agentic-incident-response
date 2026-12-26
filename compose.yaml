@@ -1,4 +1,5 @@
 # Everything runs on this machine. Only the studio is reachable, and only from here.
+name: agentic-incident-response
 services:
   studio:
     build: .

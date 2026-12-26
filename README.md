@@ -1,14 +1,14 @@
-![agentic-incident-response](assets/banner.svg)
+![Agentic Incident Response](assets/banner.svg)
 
 [![test](https://github.com/thesalmanahmd/agentic-incident-response/actions/workflows/test.yml/badge.svg)](https://github.com/thesalmanahmd/agentic-incident-response/actions/workflows/test.yml)
 
-An agentic system for incident response. It turns a storm of alerts into one incident, finds the likely root cause and picks the runbook. **In staging it fixes the problem and checks the result. In production it prepares the case, and an engineer decides.**
+An agentic system for incident response. It turns a storm of alerts into one incident, finds what is new in the logs and explains it from your own documents, with the page number. **In staging it fixes the problem and checks the result. In production it prepares the case, and an engineer decides.**
 
 ![Architecture](assets/architecture.svg)
 
 ## The problem
 
-One slow database makes five services alert. Automation can restart all five, but it can't tell which one is broken. An engineer still has to work that out by hand, usually at the worst time.
+One slow database makes five services alert. Automation can restart all five, but it can't tell which one is broken. The reason is somewhere in the logs, and the fix is often in a document nobody has opened for months. An engineer still has to connect them by hand, usually at the worst time.
 
 This design gives the searching to the system and keeps the risky decision with a person.
 
@@ -62,7 +62,9 @@ With Docker, everything starts together:
 docker compose up --build
 ```
 
-The first start downloads a model of about 1 GB. Then open http://127.0.0.1:8321.
+The first start downloads the container images and a model of about 1 GB. Then open http://127.0.0.1:8321, add the sample guides and choose the sample outage.
+
+If Ubuntu says that `compose` is an unknown command, install it with `sudo apt install docker-compose-v2`.
 
 Without Docker, use any OpenAI-compatible model server, such as [Ollama](https://ollama.com). Without a model server you still get the alert, the evidence and the matching pages.
 
