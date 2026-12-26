@@ -1,6 +1,0 @@
-{
-  "payments-api": {"environment": "staging", "replicas": 3, "ready": 0, "restarts": 14, "last_exit": "OOMKilled", "memory_limit_mib": 256, "memory_peak_mib": 254, "image": "payments-api:1.8.2", "allow": ["raise_memory", "restart"]},
-  "orders-worker": {"environment": "staging", "replicas": 2, "ready": 0, "restarts": 0, "last_exit": "ImagePullBackOff", "memory_limit_mib": 512, "memory_peak_mib": 0, "image": "orders-worker:2.0.0-typo", "allow": ["restart"]},
-  "web-frontend": {"environment": "staging", "replicas": 2, "ready": 2, "restarts": 0, "last_exit": null, "memory_limit_mib": 256, "memory_peak_mib": 121, "image": "web-frontend:4.1.0", "allow": ["restart"]},
-  "ledger-db": {"environment": "production", "replicas": 1, "ready": 0, "restarts": 3, "last_exit": "OOMKilled", "memory_limit_mib": 1024, "memory_peak_mib": 1019, "image": "ledger-db:16.4", "allow": []}
-}

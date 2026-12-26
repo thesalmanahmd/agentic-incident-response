@@ -1,0 +1,7 @@
+{
+  "staging/postgres": {"environment": "staging", "replicas": 1, "ready": 0, "restarts": 6, "last_exit": "OOMKilled", "memory_limit_mib": 512, "memory_peak_mib": 510, "image": "postgres:16.4", "allow": ["raise_memory", "restart"], "_needs_mib": 600},
+  "staging/billing": {"environment": "staging", "replicas": 2, "ready": 0, "restarts": 9, "last_exit": "OOMKilled", "memory_limit_mib": 256, "memory_peak_mib": 255, "image": "billing:3.0.1", "allow": ["raise_memory", "restart"], "_needs_mib": 4000},
+  "staging/emails": {"environment": "staging", "replicas": 2, "ready": 0, "restarts": 0, "last_exit": "ImagePullBackOff", "memory_limit_mib": 256, "memory_peak_mib": 0, "image": "emails:2.0.0-typo", "allow": ["restart"], "_needs_mib": 100},
+  "staging/web": {"environment": "staging", "replicas": 2, "ready": 2, "restarts": 0, "last_exit": null, "memory_limit_mib": 256, "memory_peak_mib": 121, "image": "web:4.1.0", "allow": ["restart"], "_needs_mib": 130},
+  "production/postgres": {"environment": "production", "replicas": 1, "ready": 0, "restarts": 3, "last_exit": "OOMKilled", "memory_limit_mib": 1024, "memory_peak_mib": 1019, "image": "postgres:16.4", "allow": ["raise_memory"], "_needs_mib": 1200}
+}

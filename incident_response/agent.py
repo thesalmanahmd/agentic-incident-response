@@ -1,4 +1,4 @@
-"""The agent: inspect, consult a runbook, propose, wait for approval, act."""
+"""The agent: inspect, consult a runbook, then act or hand over, depending on the environment."""
 
 import json
 import secrets
@@ -10,6 +10,8 @@ from pathlib import Path
 from . import runbooks
 
 APPROVAL_SECONDS = 15 * 60
+REPEAT_SECONDS = 60 * 60
+AUTOMATIC = {"staging"}  # everything else goes to an engineer
 
 
 class Denied(Exception):
@@ -65,10 +67,20 @@ class Agent:
             raise Denied(f"unknown service: {name}")
         return self.services[name]
 
+    @staticmethod
+    def _visible(service: dict) -> dict:
+        # Keys that start with "_" drive the simulation. The agent must not see them.
+        return {key: value for key, value in service.items() if not key.startswith("_")}
+
     def check(self, name: str) -> dict:
         """Read a service, find the runbook and propose a fix if one is allowed."""
         service = self._service(name)
-        result = {"service": name, "state": dict(service), "runbook": None, "proposal": None}
+        result = {
+            "service": name,
+            "state": self._visible(service),
+            "runbook": None,
+            "proposal": None,
+        }
         if service["ready"] == service["replicas"]:
             result["note"] = "healthy"
             return result
@@ -92,7 +104,7 @@ class Agent:
             service=name,
             action=book.action,
             summary=self._describe(book.action, service),
-            observed=dict(service),
+            observed=self._visible(service),
             expires=self.clock() + APPROVAL_SECONDS,
         )
         self.proposals[proposal.id] = proposal
@@ -118,14 +130,66 @@ class Agent:
             reason = "approval expired"
         elif proposal.action not in service["allow"]:
             reason = "policy no longer allows this action"
-        elif service != proposal.observed:
+        elif self._visible(service) != proposal.observed:
             reason = "service changed since the proposal, check it again"
         if reason:
             self._save("refused", proposal.service, reason)
             raise Denied(reason)
 
-        if proposal.action == "raise_memory":
-            service["memory_limit_mib"] = service["memory_limit_mib"] * 3 // 2
-        service.update(ready=service["replicas"], restarts=0, last_exit=None)
+        healthy = self._apply(service, proposal.action)
         self._save("executed", proposal.service, proposal.summary)
-        return {"service": proposal.service, "done": proposal.summary, "state": dict(service)}
+        return {
+            "service": proposal.service,
+            "done": proposal.summary,
+            "healthy": healthy,
+            "state": self._visible(service),
+        }
+
+    @staticmethod
+    def _apply(service: dict, action: str) -> bool:
+        """Change the simulated service and report whether it recovered."""
+        if action == "raise_memory":
+            service["memory_limit_mib"] = service["memory_limit_mib"] * 3 // 2
+        if service["_needs_mib"] <= service["memory_limit_mib"]:
+            service.update(ready=service["replicas"], restarts=0, last_exit=None)
+            return True
+        return False
+
+    def respond(self, name: str) -> dict:
+        """Fix staging automatically. Prepare production for an engineer."""
+        result = self.check(name)
+        service = self._service(name)
+        if result.get("note") == "healthy":
+            return {**result, "outcome": "healthy"}
+        if result["proposal"] is None:
+            return self._hand_over(result, result["note"])
+        if service["environment"] not in AUTOMATIC:
+            return self._hand_over(result, "needs an engineer's decision")
+
+        proposal = self.proposals.pop(result["proposal"]["id"])
+        result["proposal"] = None
+        since = self.clock() - REPEAT_SECONDS
+        if any(
+            entry["service"] == name and entry["event"] == "autofixed" and entry["time"] >= since
+            for entry in self.audit
+        ):
+            return self._hand_over(result, "already fixed once in the last hour, the cause remains")
+
+        before = dict(service)
+        if self._apply(service, proposal.action):
+            self._save("autofixed", name, proposal.summary)
+            return {
+                **result,
+                "outcome": "fixed",
+                "done": proposal.summary,
+                "state": self._visible(service),
+            }
+        service.clear()
+        service.update(before)
+        self._save("undone", name, proposal.summary)
+        result["tried"] = f"{proposal.summary}, did not help, undone"
+        return self._hand_over(result, "the runbook fix did not work")
+
+    def _hand_over(self, result: dict, reason: str) -> dict:
+        self._save("handed over", result["service"], reason)
+        return {**result, "outcome": "engineer", "reason": reason}
