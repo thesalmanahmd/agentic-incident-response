@@ -33,7 +33,9 @@ jobs:
           python-version: "3.13"
       - run: pip install ".[mcp,studio]" bandit pip-audit
       - run: bandit -q -r incident_response --severity-level medium
-      - run: pip-audit --skip-editable
+      # CVE-2026-137940 is a crash in Pillow's ImageMath. Pillow comes with the embedding library,
+      # and this project never uses ImageMath. No fixed version exists yet, so check again later.
+      - run: pip-audit --skip-editable --ignore-vuln CVE-2026-137940
 
   studio:
     runs-on: ubuntu-latest
