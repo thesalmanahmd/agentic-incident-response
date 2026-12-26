@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudops-agent"
+version = "0.1.0"
+description = "A small cloud operations agent with runbook retrieval, permission checks and human approval"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2,<2"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+cloudops = "cloudops_agent.cli:main"
+
+[tool.setuptools]
+packages = ["cloudops_agent"]
+
+[tool.setuptools.package-data]
+cloudops_agent = ["data/*.json", "data/runbooks/*.md"]
+
+[tool.ruff]
+line-length = 100
